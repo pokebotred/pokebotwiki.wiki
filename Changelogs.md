@@ -6,6 +6,10 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Patch 53.2 (7/23/2019)
+
+### • Fixed major bug with learnsets for all pokémons which means some pokémons learned moves that were removed from them.
+
 ## Patch 53.1 (7/23/2019)
 
 ### • Fixed filters and sort
