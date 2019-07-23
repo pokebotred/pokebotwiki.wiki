@@ -6,6 +6,77 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Path 53 (7/23/2019)
+
+### • Filter for team and friendship has been added.
+
+*team* works like *evolved* and *baby* by using a boolean value.
+
+*friendship* works like *attack* etc. by using a numeric value.
+
+```
+!pokemons team false
+!pokemons friendship 100
+```
+
+### • Sorting has also been added with the filtering.
+
+Sorting names
+
+* attack
+* defense
+* speed
+* specialattack
+* specialdefense
+* level
+* type
+* team
+* friendship
+
+Sorting is the second argument of the *!pokemons* commands.
+
+The following will filter by water types and sort by level from lowest to highest.
+
+```
+!pokemons type water level
+```
+
+### • Dream Eater will only be used when the pokémon is asleep (unless it's set as favorite move.)
+
+### • Merging accounts now works with accounts older than 24 hours.
+
+### • !freegift has been nerfed a little bit.
+
+### • !freegift now works on Discord too.
+
+### • You can now use the !baseinfo command to get base information about a pokémon
+
+The information will include move learnset etc.
+
+```
+!baseinfo Pikachu
+```
+
+### • You can set a default filter using the !setdefaultfilter command
+
+```
+!setdefaultfilter level 50
+```
+
+Which means every time you use !pokemons it will use the default filter.
+
+### • You can clear the default filter using the !cleardefaultfilter command
+
+### • You can set the default sort using the !setdefaultsort command
+
+```
+!setdefaultsort level
+```
+
+Which means the sorting of pokémons will always be by level from lowest to highest.
+
+### • You can clear the default sort using the !cleardefaultsort command
+
 ## Patch 52 (7/22/2019)
 
 ### • We now have a changelog that can help highlighting patches to the bot.
