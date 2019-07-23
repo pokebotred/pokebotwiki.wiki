@@ -77,6 +77,8 @@ Which means the sorting of pokémons will always be by level from lowest to high
 
 ### • You can clear the default sort using the !cleardefaultsort command
 
+### • Legendary Pokémons had their stats boosted.
+
 ## Patch 52 (7/22/2019)
 
 ### • We now have a changelog that can help highlighting patches to the bot.
