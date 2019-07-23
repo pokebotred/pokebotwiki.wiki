@@ -6,7 +6,7 @@ Changelogs were introduced at patch 52.
 
 ---
 
-## Path 53 (7/23/2019)
+## Patch 53 (7/23/2019)
 
 ### • Filter for team and friendship has been added.
 
