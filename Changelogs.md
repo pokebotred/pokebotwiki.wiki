@@ -10,6 +10,8 @@ Changelogs were introduced at patch 52.
 
 ### • We now have a changelog that can help highlighting patches to the bot.
 
+### • Fixed the healing value of Dream Eater, Absorb, Mega Drain etc.
+
 ### • Fixed missing TM move (Soft Boiled) (TM41).
 
 ### • Added an extra optional argument to !battle, !attack, !combat and !fight that allows you to set a team.
