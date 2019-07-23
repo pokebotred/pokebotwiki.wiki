@@ -6,6 +6,14 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Patch 54 (7/23/2019)
+
+### • Fixed filters and sort
+
+### • Boosted stats now shows with !stats
+
+### • Shiny Pokémons had their stats boosted by 18
+
 ## Patch 53 (7/23/2019)
 
 ### • Filter for team and friendship has been added.
