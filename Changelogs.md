@@ -6,7 +6,7 @@ Changelogs were introduced at patch 52.
 
 ---
 
-## Patch 54 (7/23/2019)
+## Patch 53.1 (7/23/2019)
 
 ### • Fixed filters and sort
 
