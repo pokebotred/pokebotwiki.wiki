@@ -6,6 +6,16 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Patch 54 (7/24/2019)
+
+### • Gen II and Gen III moves has been added along with TMs from those generations.
+
+**Gen II** tms has a prefix of **1** Ex. **TM50** in **Gen II** is named **TM150**
+
+**Gen III** tms has a prefix of **2** Ex. **TM50** in **Gen III** is named **TM250**
+
+*Please note that some move mechanics may not work as intended and/or not be implemented. Please report them in the bug report channel on Discord so we can fix them / implement them.* 
+
 ## Patch 53.2 (7/23/2019)
 
 ### • Fixed major bug with learnsets for all pokémons which means some pokémons learned moves that were removed from them.
