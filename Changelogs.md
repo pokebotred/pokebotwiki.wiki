@@ -4,6 +4,10 @@ This allows you to read about our newest updates.
 
 Changelogs were introduced at patch 52.
 
+Please consider supporting us on Patreon for future updates and in-game perks:
+
+https://www.patreon.com/pokebotred
+
 ---
 
 ## Patch 57 (7/25/2019)
