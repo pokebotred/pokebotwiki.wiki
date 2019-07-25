@@ -6,6 +6,14 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Patch 56 (7/25/2019)
+
+### • Fixed Aurora Beam
+
+### • Fixed the type table integration (again)
+
+### • Added Magnitude's mechanics
+
 ## Patch 55 (7/25/2019)
 
 ### • Fixed the type table integration for pokémons with multiple types.
