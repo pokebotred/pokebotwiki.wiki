@@ -24,7 +24,7 @@ To get Umbreon, Eevee must love you and be evolved using a moon stone during nig
 
 To get Espeon, Eevee must love you and be evolved using a sun stone during day.
 
-### • Shedinja has been added as an extra evolution to Nincada when you have at least 1 (regular Poké Ball) in your inventory and Nincada.
+### • Shedinja has been added as an extra evolution to Nincada when you have at least 1 regular Poké Ball in your inventory and Nincada.
 
 Shedinja will have similar abilities to what it has in the games. Ex. 1 hp but only super effective moves can hit it.
 
