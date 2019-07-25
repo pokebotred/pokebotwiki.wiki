@@ -10,6 +10,12 @@ Changelogs were introduced at patch 52.
 
 ### • Day/Night has been implemented. It changes approximately every 6 hours. It's identifiable by an icon in the top-right corner of images uploaded by the bot.
 
+Day:
+![Day](https://github.com/pokebotred/pokebotwiki/blob/master/media/day.png?raw=true)
+
+Night:
+![Night](https://github.com/pokebotred/pokebotwiki/blob/master/media/night.png?raw=true)
+
 ### • Umbreon and Espeon is now available by evolving Eevee.
 
 To get Umbreon, Eevee must love you and be evolved using a moon stone during night.
