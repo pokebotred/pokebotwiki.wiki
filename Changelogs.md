@@ -6,6 +6,14 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Patch 55 (7/25/2019)
+
+### • Fixed the type table integration for pokémons with multiple types.
+
+### • Traded pokémons will now be at -25 friendship.
+
+### • Changed the graphical layout of wild pokémons (Smaller font for stats + level on the same line as name.)
+
 ## Patch 54 (7/24/2019)
 
 ### • Gen II and Gen III moves has been added along with TMs from those generations.
