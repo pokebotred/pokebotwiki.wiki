@@ -6,6 +6,22 @@ Changelogs were introduced at patch 52.
 
 ---
 
+## Patch 57 (7/25/2019)
+
+### • Day/Night has been implemented. It changes approximately every 6 hours. It's identifiable by an icon in the top-right corner of images uploaded by the bot.
+
+### • Umbreon and Espeon is now available by evolving Eevee.
+
+To get Umbreon, Eevee must love you and be evolved using a moon stone during night.
+
+To get Espeon, Eevee must love you and be evolved using a sun stone during day.
+
+### • Shedinja has been added as an extra evolution to Nincada when you have at least 1 (regular Poké Ball) in your inventory and Nincada.
+
+Shedinja will have similar abilities to what it has in the games. Ex. 1 hp but only super effective moves can hit it.
+
+### • Hatching pokémons now adds 100 friendship points instead of 25 as before.
+
 ## Patch 56 (7/25/2019)
 
 ### • Fixed Aurora Beam
