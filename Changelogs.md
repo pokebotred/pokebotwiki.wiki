@@ -10,6 +10,43 @@ https://www.patreon.com/pokebotred
 
 ---
 
+## Patch 58 (7/26/2019)
+
+### • Lots of new move mechanics (This is the first update with the first batch of new move mechanics from gen 2 / gen 3)
+
+* This includes moves with weather changes, curse etc.
+* Please still report missing move mechanics!
+
+### • Fixed setting new team for battles when the current team is empty.
+
+### • Wild pokémons will now have a minor randomized stat change (which means they can become weaker/stronger than usual)
+
+### • Fixed Day/Night not changing properly
+
+### • Pokémons no longer recover when they are switched out
+
+### • Teleport used by a wild pokémon will have it teleport away
+
+### • Fixed type table
+
+### • !badges has been slimmed down (No longer shows images)
+
+### • !badgesall has been implemented shows images for all the badges
+
+### • !friendship has been implemented which works like !stats but only displays the friendship of it
+
+### • Moves learned when leveled up now shows in the message during levels up in battles.
+
+### • New battle system (Battle V3)
+
+Please report any issues with the new battle system if you have found some inconsistency with between the old system and the new one.
+
+### • !team will now replace the current pokémon at the index
+
+### • !swap has been implemented which can swap two indexes in the team
+
+### • Fixed a lot of bugs
+
 ## Patch 57 (7/25/2019)
 
 ### • Day/Night has been implemented. It changes approximately every 6 hours. It's identifiable by an icon in the top-right corner of images uploaded by the bot.
