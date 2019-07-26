@@ -41,6 +41,12 @@ https://www.patreon.com/pokebotred
 
 Please report any issues with the new battle system if you have found some inconsistency with between the old system and the new one.
 
+### • !info can now take a secondary parameter to only display a specific team.
+
+```
+!info 2
+```
+
 ### • !team will now replace the current pokémon at the index
 
 ### • !swap has been implemented which can swap two indexes in the team
