@@ -4,6 +4,12 @@ You can change your avatar using the `!avatar` command on discord but it can onl
 !avatar NAME
 ```
 
+Ex.
+
+```
+!avatar Ethan
+```
+
 Below is a list of all avatars, their names and requirements.
 
 ## Avatars Available To Everyone
