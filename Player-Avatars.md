@@ -14,59 +14,59 @@ Below is a list of all avatars, their names and requirements.
 
 ### Calem
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Calem](https://github.com/pokebotred/pokebotwiki/blob/master/media/Calem.png?raw=true)
 
 ### Elio
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Elio](https://github.com/pokebotred/pokebotwiki/blob/master/media/Elio.png?raw=true)
 
 ### Hilbert
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Hilbert](https://github.com/pokebotred/pokebotwiki/blob/master/media/Hilbert.png?raw=true)
 
 ### Hilda
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Hilda](https://github.com/pokebotred/pokebotwiki/blob/master/media/Hilda.png?raw=true)
 
 ### Leaf
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Leaf](https://github.com/pokebotred/pokebotwiki/blob/master/media/Leaf.png?raw=true)
 
 ### Lucas
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Lucas](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lucas.png?raw=true)
 
 ### Lyra
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Lyra](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lyra.png?raw=true)
 
 ### Nate
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Nate](https://github.com/pokebotred/pokebotwiki/blob/master/media/Nate.png?raw=true)
 
 ### Selene
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Selene](https://github.com/pokebotred/pokebotwiki/blob/master/media/Selene.png?raw=true)
 
 ### Serena
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Serena](https://github.com/pokebotred/pokebotwiki/blob/master/media/Serena.png?raw=true)
 
 ### Tierno
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Tierno](https://github.com/pokebotred/pokebotwiki/blob/master/media/Tierno.png?raw=true)
 
 ### Trace
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Trace](https://github.com/pokebotred/pokebotwiki/blob/master/media/Trace.png?raw=true)
 
 ### Trevor
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Trevor](https://github.com/pokebotred/pokebotwiki/blob/master/media/Trevor.png?raw=true)
 
 ### Wally
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Wally](https://github.com/pokebotred/pokebotwiki/blob/master/media/Wally.png?raw=true)
 
 ## Avatars That Can Be Obtained
 
@@ -75,38 +75,38 @@ Below is a list of all avatars, their names and requirements.
 * Obtained if you have a Pikachu or Surfing-Pikachu.
 * While you have Chase as an avatar then you cannot get rid of Pikachu or evolve Pikachu.
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Chase](https://github.com/pokebotred/pokebotwiki/blob/master/media/Chase.png?raw=true)
 
 ### Elaine
 
 * Obtained if you have an Eevee.
 * While you have Elaine as an avatar then you cannot get rid of Eevee or evolve Eevee.
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Elaine](https://github.com/pokebotred/pokebotwiki/blob/master/media/Elaine.png?raw=true)
 
 ### Red
 
 * Obtained when you have all 8 Kanto badges
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Red](https://github.com/pokebotred/pokebotwiki/blob/master/media/Red.png?raw=true)
 
 ### Blue
 
 * Obtained when you have all 8 Kanto badges
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Blue](https://github.com/pokebotred/pokebotwiki/blob/master/media/Blue.png?raw=true)
 
 ### Silver
 
 * Obtained when you have all 8 Johto badges
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Silver](https://github.com/pokebotred/pokebotwiki/blob/master/media/Silver.png?raw=true)
 
 ### Kris
 
 * Obtained when you hatch an egg containing Togepi
 
-![Brendan](https://github.com/pokebotred/pokebotwiki/blob/master/media/Brendan.png?raw=true)
+![Kris](https://github.com/pokebotred/pokebotwiki/blob/master/media/Kris.png?raw=true)
 
 ### May
 
