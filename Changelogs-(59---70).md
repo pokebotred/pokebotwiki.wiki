@@ -1,0 +1,41 @@
+## Patch 59 (7/28/2019)
+
+### • Player avatars has been implemented
+
+Please see https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars for more information.
+
+Commands associated with avatars:
+
+* !avatar NAME (Sets the avatar)
+* !myavatars (Shows all your avatars)
+
+### • !info No longer shows teams
+
+### • !showteams will show your current teams. It works just like !info did with a filter for team index too.
+
+```
+!showteams
+!showteams 2
+```
+
+### • New level filter for !pokemons etc.
+
+You can now specify one of the following filters to filter by level.
+
+* level= (Equal to the given level)
+* level< (Below the given level)
+* level<= (Below or equal to the given level)
+* level> (Above the given level)
+* level>= (Above or equal to the given level)
+* level (This is the same as level>=)
+
+Example:
+
+```
+!pokemons level<= 10 (Shows all pokémons that are below or equal to level 10)
+!pokemons level= 50 (Shows all pokémons that are level 50)
+```
+
+### • Pokémon stats now show the value with their stats boosts included (Instead of separated as before.)
+
+### • Fixed some bugs
