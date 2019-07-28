@@ -20,7 +20,7 @@ You can always see your Poké Points using either the !money or the !info comman
 * The top 1 player receives 2 PKP instead of 1 PKP for being in top 10
 * Special events etc. rewards PKP points as well
 
-This means PKP is obtainable without purchasing or being a Patreon supporter.
+This means Poké Points are obtainable without purchasing or being a Patreon supporter.
 
 ## Patreon Poké Points Rewards
 
