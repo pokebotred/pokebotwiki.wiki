@@ -108,6 +108,8 @@ To use the skin you've purchased simply use the !skin command.
 
 ## Items
 
+**QT = Quantity**
+
 | Item | Description | Price (PKP) |
 |---|---|---|
 | Special Ball (QT: 5) | A Poké Ball with 10% higher chance than an Ultra Ball | 5 PKP |
