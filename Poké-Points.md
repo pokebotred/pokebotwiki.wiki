@@ -79,16 +79,15 @@ https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
 
 | Avatar | Image | Price (PKP) |
 |---|---|---|
-| Prof. Oak | IMG | 100 PKP |
-| Prof. Elm| IMG | 100 PKP |
-| Cynthia | IMG | 150 PKP |
-| Lance | IMG | 150 PKP |
-| Ash | IMG | 120 PKP |
-| Gary | IMG | 120 PKP |
-| Jessie| IMG | 200 PKP |
-| James | IMG | 200 PKP |
-| Giovanni | IMG | 250 PKP |
-| N | IMG | 250 PKP |
+| Prof. Oak | ![Prof. Oak](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Oak.png?raw=true) | 100 PKP |
+| Prof. Elm| ![Prof. Elm](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Elm.png?raw=true) | 100 PKP |
+| Ash | ![Ash](https://github.com/pokebotred/pokebotwiki/blob/master/media/Ash.png?raw=true) | 120 PKP |
+| Lance | ![Lance](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lance.png?raw=true) | 150 PKP |
+| Giovanni | ![Giovanni](https://github.com/pokebotred/pokebotwiki/blob/master/media/Giovanni.png?raw=true) | 150 PKP |
+| Jessie| ![Jessie](https://github.com/pokebotred/pokebotwiki/blob/master/media/Jessie.png?raw=true) | 200 PKP |
+| James | ![James](https://github.com/pokebotred/pokebotwiki/blob/master/media/James.png?raw=true) | 200 PKP |
+| Cynthia | ![Cynthia](https://github.com/pokebotred/pokebotwiki/blob/master/media/Cynthia.png?raw=true) | 250 PKP |
+| N | ![N](https://github.com/pokebotred/pokebotwiki/blob/master/media/N.png?raw=true) | 250 PKP |
 
 ## Pokémon Skins
 
