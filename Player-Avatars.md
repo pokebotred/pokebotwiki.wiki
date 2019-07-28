@@ -1,4 +1,4 @@
-You can change your avatar using the `!avatar` command on discord but it can only be used once every 24 hours unless new avatars are obtained by you then you can change right away.
+You can change your avatar using the `!avatar` command on discord but it can only be used once every 24 hours.
 
 ```
 !avatar NAME
