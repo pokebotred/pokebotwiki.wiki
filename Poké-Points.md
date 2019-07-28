@@ -87,8 +87,8 @@ https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
 | Giovanni | ![Giovanni](https://github.com/pokebotred/pokebotwiki/blob/master/media/Giovanni.png?raw=true) | Double money rewards from battles (1/200 chance to pickup PKP.) | 150 PKP |
 | Jessie| ![Jessie](https://github.com/pokebotred/pokebotwiki/blob/master/media/Jessie.png?raw=true) | 15% higher catch rate | 200 PKP |
 | James | ![James](https://github.com/pokebotred/pokebotwiki/blob/master/media/James.png?raw=true) | 15% higher catch rate | 200 PKP |
-| Cynthia | ![Cynthia](https://github.com/pokebotred/pokebotwiki/blob/master/media/Cynthia.png?raw=true) | 10% higher chance your pokémons will love you. | 250 PKP |
-| N | ![N](https://github.com/pokebotred/pokebotwiki/blob/master/media/N.png?raw=true) | 10% higher chance your pokémons will love you. | 250 PKP |
+| Cynthia | ![Cynthia](https://github.com/pokebotred/pokebotwiki/blob/master/media/Cynthia.png?raw=true) | 10% higher chance your pokémons will love you during battle. | 250 PKP |
+| N | ![N](https://github.com/pokebotred/pokebotwiki/blob/master/media/N.png?raw=true) | 10% higher chance your pokémons will love you during battle. | 250 PKP |
 
 ## Pokémon Skins
 
