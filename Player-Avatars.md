@@ -18,6 +18,10 @@ To check your unlocked avatars then you can use the **!myavatars** command.
 
 Below is a list of all avatars, their names and requirements.
 
+## Avatars Available For Purchase
+
+https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points#player-avatars
+
 ## Avatars Available To Everyone
 
 ### Brendan
