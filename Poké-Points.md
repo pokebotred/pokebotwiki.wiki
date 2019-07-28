@@ -1,0 +1,107 @@
+Poké Points are a unique currency in the world of Pokébot Red.
+
+They can be used to purchase unique items, avatars and skins for Pokémons etc.
+
+These can be obtained through playing or can be purchased.
+
+Purchasing Poké Points helps Pokébot staying alive and covering server expenses etc.
+
+You can always see your Poké Points using either the !money or the !info commands.
+
+```
+!money
+!info
+```
+
+## Patreon Poké Points Rewards
+
+If you're a supporter on Patreon you'll receive a monthly reward including Poké Points.
+
+You can see Patreon rewards here:
+
+https://patreon.com/pokebotred
+
+| Tier  | Poké Points Reward (Monthly) |
+|---|---|
+| Trainer | 100 |
+| Gym Leader | 200 |
+| Elite Four Member | 300 |
+
+## Purchase Poké Points
+
+| Poké Points  | Price (USD) | Buy |
+|---|---|---|
+| 100 PKP | $5  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=J8CTAZW2W52FY) |
+| 300 PKP  | $12  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=N86LDDD5LSVLY) |
+| 1000 PKP  | $25  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=C3A6DTPY3VQB2) |
+
+## How To Purchase?
+
+1. Click on one of the **Purchase Buttons** above
+2. Pay the amount and state your **Trainer ID**
+3. Your purchase will be added to your account within 24 hours (Typically much shorter time.)
+
+### If you haven't received your purchase within 24 hours
+
+**or**
+
+### If you didn't state your Trainer ID when purchasing follow these steps
+
+1. Contact **bauss** (owner) on Discord *OR* contact us on messenger on our Facebook page.
+2. State your Transaction ID and Trainer ID
+3. Wait for a response
+4. You will receive your purchase shortly
+
+---
+
+# Poké Points Store
+
+To buy something from the Poké Points store simply use the `!pokestore` command on Discord.
+
+```
+!pokestore Prof. Oak
+```
+
+## Player Avatars
+
+After purchasing an avatar see:
+
+https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
+
+| Avatar | Image | Price (PKP) |
+|---|---|---|
+| Prof. Oak | IMG | 100 PKP |
+| Prof. Elm| IMG | 100 PKP |
+| Cynthia | IMG | 150 PKP |
+| Lance | IMG | 150 PKP |
+| Ash | IMG | 120 PKP |
+| Gary | IMG | 120 PKP |
+| Jessie| IMG | 200 PKP |
+| James | IMG | 200 PKP |
+| Giovanni | IMG | 250 PKP |
+| N | IMG | 250 PKP |
+
+## Pokémon Skins
+
+To use the skin you've purchased simply use the !skin command.
+
+```
+!skin Pikachu Cute Pikachu
+!skin cd67d6aa-3b17-ba41-9f3d-18103a574289 Cute Pikachu
+```
+
+| Skin | Image | Price (PKP) |
+|---|---|---|
+| Badass Pikachu | IMG | 200 PKP |
+| Cute Pikachu | IMG | 250 PKP |
+| Cool Squirtle | IMG | 250 PKP |
+| Team Rocket Meowth | IMG | 200 PKP |
+
+## Items
+
+| Item | Description | Price (PKP) |
+|---|---|---|
+| Special Ball (QT: 5) | A Poké Ball with 10% higher chance than an Ultra Ball | 5 PKP |
+| Special Potion (QT: 5) | Heals Pokémons up to 500 HP | 5 PKP |
+| Double EXP-Dex (QT: 1) | Double EXP for up to 6 hours (You can only use 1 per day) | 25 PKP |
+| Triple EXP-Dex (QT: 1) | Triple EXP for up to 12 hours (You can only use 1 per day) | 50 PKP |
