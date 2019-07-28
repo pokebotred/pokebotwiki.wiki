@@ -17,7 +17,7 @@ You can always see your Poké Points using either the !money or the !info comman
 
 ## Poké Points Rewards
 
-* Every user can receive 1 free PKP every time they use !freegift (Which can be used each 24 hours.)
+* Every user can receive 1 free PKP every time they use !freegift (Which can be used each 24 hours.) (There is a 1/2000 chance to receive 20 PKP.)
 * All top 10 players receive an extra 1 PKP a day
 * The top 1 player receives 2 PKP instead of 1 PKP for being in top 10
 * Special events etc. rewards PKP points as well
