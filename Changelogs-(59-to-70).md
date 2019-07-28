@@ -1,3 +1,7 @@
+## Patch 60 (7/28/2019)
+
+### • !avatar is no longer case-sensitive.
+
 ## Patch 59 (7/28/2019)
 
 ### • Player avatars has been implemented
