@@ -101,8 +101,8 @@ To use the skin you've purchased simply use the !skin command.
 
 | Skin | Image | Price (PKP) |
 |---|---|---|
-| Badass Pikachu | IMG | 200 PKP |
-| Cute Pikachu | IMG | 250 PKP |
+| Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | 200 PKP |
+| Cute Pikachu | ![Cute Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_pikachu.png?raw=true) | 250 PKP |
 | Cool Squirtle | IMG | 250 PKP |
 | Team Rocket Meowth | IMG | 200 PKP |
 
