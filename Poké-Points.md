@@ -85,7 +85,7 @@ https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
 | Prof. Elm| ![Prof. Elm](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Elm.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Ash | ![Ash](https://github.com/pokebotred/pokebotwiki/blob/master/media/Ash.png?raw=true) | Higher evolution chance | 120 PKP |
 | Lance | ![Lance](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lance.png?raw=true) | Your dragon pokémons will deal 1.5 x times | 150 PKP |
-| Giovanni | ![Giovanni](https://github.com/pokebotred/pokebotwiki/blob/master/media/Giovanni.png?raw=true) | Double money rewards from battles | 150 PKP |
+| Giovanni | ![Giovanni](https://github.com/pokebotred/pokebotwiki/blob/master/media/Giovanni.png?raw=true) | Double money rewards from battles (1/200 chance to pickup PKP.) | 150 PKP |
 | Jessie| ![Jessie](https://github.com/pokebotred/pokebotwiki/blob/master/media/Jessie.png?raw=true) | 15% higher catch rate | 200 PKP |
 | James | ![James](https://github.com/pokebotred/pokebotwiki/blob/master/media/James.png?raw=true) | 15% higher catch rate | 200 PKP |
 | Cynthia | ![Cynthia](https://github.com/pokebotred/pokebotwiki/blob/master/media/Cynthia.png?raw=true) | Your pokémons can never have below 10 friendship points. (This only counts for pokémons you've caught yourself.) - Also a 10% higher chance your pokémons will love you. | 250 PKP |
