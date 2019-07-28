@@ -18,8 +18,7 @@ You can always see your Poké Points using either the !money or the !info comman
 ## Poké Points Rewards
 
 * Every user can receive 1 free PKP every time they use !freegift (Which can be used each 24 hours.) (There is a 1/2000 chance to receive 20 PKP.)
-* All top 10 players receive an extra 1 PKP a day
-* The top 1 player receives 2 PKP instead of 1 PKP for being in top 10
+* Top players receive daily Poké Points. Rank 1: 5 PKP | Rank 5-2: 4 PKP | Rank 10-6: 3 PKP
 * Special events etc. rewards PKP points as well
 
 This means Poké Points are obtainable without purchasing or being a Patreon supporter.
