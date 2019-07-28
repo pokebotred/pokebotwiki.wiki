@@ -10,7 +10,11 @@ Ex.
 !avatar Ethan
 ```
 
-**THE COMMAND IS CASE-SENSITIVE**
+To check your unlocked avatars then you can use the **!myavatars** command.
+
+```
+!myavatars
+```
 
 Below is a list of all avatars, their names and requirements.
 
