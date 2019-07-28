@@ -68,7 +68,7 @@ https://patreon.com/pokebotred
 To buy something from the Poké Points store simply use the `!pokestore` command on Discord.
 
 ```
-!pokestore Prof. Oak
+!pokestore Prof-Oak
 ```
 
 ## Player Avatars
@@ -99,12 +99,12 @@ To use the skin you've purchased simply use the !skin command.
 !skin cd67d6aa-3b17-ba41-9f3d-18103a574289 Cute Pikachu
 ```
 
-| Skin | Image | Price (PKP) |
-|---|---|---|
-| Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | 200 PKP |
-| Cute Pikachu | ![Cute Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_pikachu.png?raw=true) | 250 PKP |
-| Cool Squirtle | IMG | 250 PKP |
-| Team Rocket Meowth | IMG | 200 PKP |
+| Skin | Image | Ability | Price (PKP) |
+|---|---|---|---|
+| Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | Always deals 1.5 x damage | 200 PKP |
+| Cute Pikachu | ![Cute Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_pikachu.png?raw=true) | 10% higher chance to love you during battle | 250 PKP |
+| Cool Squirtle | ![Cool Squirtle](https://github.com/pokebotred/pokebotwiki/blob/master/media/cool_squirtle.png?raw=true) | Opponent's pokémon may not attack because of intimidation | 250 PKP |
+| Team Rocket Meowth | ![Team Rocket Meowth](https://github.com/pokebotred/pokebotwiki/blob/master/media/team_rocket_meowth.png?raw=true) | When part of your team there is a 10% higher chance to catch a pokémon | 200 PKP |
 
 ## Items
 
