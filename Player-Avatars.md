@@ -10,6 +10,8 @@ Ex.
 !avatar Ethan
 ```
 
+**THE COMMAND IS CASE-SENSITIVE**
+
 Below is a list of all avatars, their names and requirements.
 
 ## Avatars Available To Everyone
