@@ -1,3 +1,5 @@
+*This feature will be available from Patch 61*
+
 Poké Points are a unique currency in the world of Pokébot Red.
 
 They can be used to purchase unique items, avatars and skins for Pokémons etc.
