@@ -1,3 +1,23 @@
+## Patch 61 (7/29/2019)
+
+### • Poké Points now have some usage.
+
+See this for more information:
+
+https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points
+
+### • Fixed a typo of "Moon Stone" that made it impossible to evolve Eevee into Umbreon.
+
+### • Fixed TM prices.
+
+### • New avatars and skins for pokémons has been added. Each with some additional minor abilities too.
+
+### • Top players (Rank 1 - 10) are now rewarded Poké Points
+
+### • Poké Points are rewarded with !freegift
+
+### • Fixed some bugs.
+
 ## Patch 60 (7/28/2019)
 
 ### • !avatar is no longer case-sensitive.
