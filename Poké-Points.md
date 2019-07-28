@@ -13,6 +13,15 @@ You can always see your Poké Points using either the !money or the !info comman
 !info
 ```
 
+## Poké Points Rewards
+
+* Every user can receive 1 free PKP every time they use !freegift (Which can be used each 24 hours.)
+* All top 10 players receive an extra 1 PKP a day
+* The top 1 player receives 2 PKP instead of 1 PKP for being in top 10
+* Special events etc. rewards PKP points as well
+
+This means PKP is obtainable without purchasing or being a Patreon supporter.
+
 ## Patreon Poké Points Rewards
 
 If you're a supporter on Patreon you'll receive a monthly reward including Poké Points.
