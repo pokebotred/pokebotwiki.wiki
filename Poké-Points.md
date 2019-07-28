@@ -112,7 +112,7 @@ To use the skin you've purchased simply use the !skin command.
 
 | Item | Description | Price (PKP) |
 |---|---|---|
-| Special Ball (QT: 5) | A Poké Ball with 10% higher chance than an Ultra Ball | 5 PKP |
-| Special Potion (QT: 5) | Heals Pokémons up to 500 HP | 5 PKP |
+| Special Ball (QT: 5) | A Poké Ball with 10% higher chance than an Ultra Ball | 20 PKP |
+| Special Potion (QT: 5) | Heals Pokémons up to 500 HP | 20 PKP |
 | Double EXP-Dex (QT: 1) | Double EXP for up to 6 hours (You can only use 1 per day) | 25 PKP |
 | Triple EXP-Dex (QT: 1) | Triple EXP for up to 12 hours (You can only use 1 per day) | 50 PKP |
