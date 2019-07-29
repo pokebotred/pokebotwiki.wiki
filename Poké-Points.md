@@ -99,6 +99,8 @@ To use the skin you've purchased simply use the !skin command.
 !skin cd67d6aa-3b17-ba41-9f3d-18103a574289 Cute Pikachu
 ```
 
+**Note: You cannot evolve Pokémons that has any skins.**
+
 | Skin | Image | Ability | Price (PKP) |
 |---|---|---|---|
 | Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | Always deals 1.5 x damage **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 200 PKP |
