@@ -114,6 +114,25 @@ You can see all your skins with the !myskins command.
 | Cool Squirtle | ![Cool Squirtle](https://github.com/pokebotred/pokebotwiki/blob/master/media/cool_squirtle.png?raw=true) | Opponent's pokémon may not attack because of intimidation | 250 PKP |
 | Team Rocket Meowth | ![Team Rocket Meowth](https://github.com/pokebotred/pokebotwiki/blob/master/media/team_rocket_meowth.png?raw=true) | When part of your team there is a 10% higher chance to catch a pokémon | 200 PKP |
 
+### Skins That Are Coming Soon
+
+| Skin | Image | Ability | Price (PKP) |
+|---|---|---|---|
+| Libre Pikachu | ![Libre Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/libre_pikachu.png?raw=true) | Always deals 1.2 x damage - Mood damage is ignored. **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 150 PKP |
+| Oldschool Lapras | ![Oldschool Lapras](https://github.com/pokebotred/pokebotwiki/blob/master/media/oldschool_lapras.png?raw=true) | 10% chance to deal 2 x damage - with mood damage it can be 4 x damage | 150 PKP |
+| Baby Ho-Oh | ![Baby Ho-Oh](https://github.com/pokebotred/pokebotwiki/blob/master/media/baby_ho_oh.png?raw=true) | 10% higher chance to love you during battle | 200 PKP |
+| Cute Ampharos | ![Cute Ampharos](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_ampharos.png?raw=true) | Gives an additional 300 friendship points upon first usage and 5% higher chance to love you during battle | 200 PKP |
+| Cute Espeon | ![Cute Espeon](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_espeon.png?raw=true) | Psychic attacks for your whole team deals 1.5 x damage | 222 PKP |
+| Cute Umbreon | ![Cute Umbreon](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_umbreon.png?raw=true) | Dark attacks for your whole team deals 1.5 x damage | 222 PKP |
+| Birthday Togepi | ![Birthday Togepi](https://github.com/pokebotred/pokebotwiki/blob/master/media/birthday_togepi.png?raw=true) | Double rewards when using !freegift if Togepi loves you and is a part of your team. | 250 PKP |
+| Princess Eevee | ![Princess Eevee](https://github.com/pokebotred/pokebotwiki/blob/master/media/princess_eevee.png?raw=true) | The opponent may fall in love with your Eevee which will cause them not to do anything when it's their turn. | 250 PKP |
+| Pop Star Pikachu | ![Pop Star Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/pop_star_pikachu.png?raw=true) | The opponent may fall in love with your Eevee which will cause them not to do anything when it's their turn. | 250 PKP |
+| Galaxy Dragonair | ![Galaxy Dragonair](https://github.com/pokebotred/pokebotwiki/blob/master/media/galaxy_dragonair.png?raw=true) | 10% chance to evade damaging attacks | 300 PKP |
+| Mega Blastoise | ![Mega Blastoise](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_blastoise.png?raw=true) | Water attacks always deal 2 x damage | 300 PKP |
+| Mega Venusaur | ![Mega Venusaur](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_venusaur.png?raw=true) | Grass attacks always deal 2 x damage | 300 PKP |
+| Mega Charizard | ![Mega Charizard](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_charizard.png?raw=true) | Fire and dragon attacks always deal 2 x damage. Attacks towards Mega Mewtwo will not be weakened. | 300 PKP |
+| Mega Mewtwo | ![Mega Mewtwo](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_mewtwo.png?raw=true) | All attacks are weakened unless performed by Mega Charizard. | 350 PKP |
+
 ## Items
 
 **QT = Quantity**
