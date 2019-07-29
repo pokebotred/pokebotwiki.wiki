@@ -8,6 +8,8 @@ Check this for more info:
 
 ### • !stats now displays the total stats properly
 
+### • !stats will now display combat mode (Whether the Pokémon is Neutral, Offensive or Defensive.) (Will be available in Patch 62.1)
+
 ### • !showteams now displays EXP for each pokémon.
 
 ### • !clearteam will clear the current team (Will be available in Patch 62.1)
