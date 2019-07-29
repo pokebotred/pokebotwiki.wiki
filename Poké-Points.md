@@ -119,7 +119,7 @@ You can see all your skins with the !myskins command.
 | Skin | Image | Ability | Price (PKP) |
 |---|---|---|---|
 | Libre Pikachu | ![Libre Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/libre_pikachu.png?raw=true) | Always deals 1.2 x damage - Mood damage is ignored. **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 150 PKP |
-| Oldschool Lapras | ![Oldschool Lapras](https://github.com/pokebotred/pokebotwiki/blob/master/media/oldschool_lapras.png?raw=true) | 10% chance to deal 2 x damage - with mood damage it can be 4 x damage | 150 PKP |
+| Oldschool Lapras | ![Oldschool Lapras](https://github.com/pokebotred/pokebotwiki/blob/master/media/oldschool_lapras.png?raw=true) | 10% chance to deal 2 x damage - with mood damage it can be 6 x damage | 150 PKP |
 | Baby Ho-Oh | ![Baby Ho-Oh](https://github.com/pokebotred/pokebotwiki/blob/master/media/baby_ho_oh.png?raw=true) | 10% higher chance to love you during battle | 200 PKP |
 | Cute Ampharos | ![Cute Ampharos](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_ampharos.png?raw=true) | Gives an additional 300 friendship points upon first usage and 5% higher chance to love you during battle | 200 PKP |
 | Cute Espeon | ![Cute Espeon](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_espeon.png?raw=true) | Psychic attacks for your whole team deals 1.5 x damage | 222 PKP |
