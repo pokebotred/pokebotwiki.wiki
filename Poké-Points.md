@@ -109,7 +109,7 @@ You can see all your skins with the !myskins command.
 
 | Skin | Image | Ability | Price (PKP) |
 |---|---|---|---|
-| Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | Always deals 1.5 x damage **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 200 PKP |
+| Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | Always deals 1.5 x damage - Mood damage is ignored. **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 200 PKP |
 | Cute Pikachu | ![Cute Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_pikachu.png?raw=true) | 10% higher chance to love you during battle **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 250 PKP |
 | Cool Squirtle | ![Cool Squirtle](https://github.com/pokebotred/pokebotwiki/blob/master/media/cool_squirtle.png?raw=true) | Opponent's pokémon may not attack because of intimidation | 250 PKP |
 | Team Rocket Meowth | ![Team Rocket Meowth](https://github.com/pokebotred/pokebotwiki/blob/master/media/team_rocket_meowth.png?raw=true) | When part of your team there is a 10% higher chance to catch a pokémon | 200 PKP |
