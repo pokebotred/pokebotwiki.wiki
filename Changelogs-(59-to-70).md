@@ -12,7 +12,7 @@ Check this for more info:
 
 ### • !showteams now displays EXP for each pokémon.
 
-### • !clearteam will clear the current team (Will be available in Patch 62.1)
+### • !clearteam will clear the current team
 
 ## Patch 61 (7/29/2019)
 
