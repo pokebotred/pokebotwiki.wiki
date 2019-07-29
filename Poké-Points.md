@@ -41,9 +41,9 @@ https://patreon.com/pokebotred
 
 | Poké Points  | Price (USD) | Buy |
 |---|---|---|
-| 100 PKP | $5  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=J8CTAZW2W52FY) |
-| 300 PKP  | $12  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=N86LDDD5LSVLY) |
-| 1000 PKP  | $25  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=C3A6DTPY3VQB2) |
+| 200 PKP | $5  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=J8CTAZW2W52FY) |
+| 600 PKP  | $12  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=N86LDDD5LSVLY) |
+| 1500 PKP  | $22  | [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_buynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=C3A6DTPY3VQB2) |
 
 ## How To Purchase?
 
