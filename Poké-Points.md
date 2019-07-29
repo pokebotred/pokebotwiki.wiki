@@ -99,6 +99,12 @@ To use the skin you've purchased simply use the !skin command.
 !skin cd67d6aa-3b17-ba41-9f3d-18103a574289 Cute Pikachu
 ```
 
+You can see all your skins with the !myskins command.
+
+```
+!myskins
+```
+
 **Note: You cannot evolve Pokémons that has any skins.**
 
 | Skin | Image | Ability | Price (PKP) |
