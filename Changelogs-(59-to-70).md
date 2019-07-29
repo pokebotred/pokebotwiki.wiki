@@ -1,3 +1,19 @@
+## Patch 62 (7/29/2019)
+
+### • 14 new skins for Pokémons has been added.
+
+Check this for more info:
+
+---
+
+### • Fixed some critical bugs
+
+### • !stats now displays the total stats properly
+
+### • !showteams now displays EXP for each pokémon.
+
+### • !clearteam will clear the current team (Will be available in Patch 62.1)
+
 ## Patch 61 (7/29/2019)
 
 ### • Poké Points now have some usage.
