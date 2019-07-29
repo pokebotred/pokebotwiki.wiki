@@ -4,8 +4,6 @@
 
 Check this for more info:
 
----
-
 ### • Fixed some critical bugs
 
 ### • !stats now displays the total stats properly
