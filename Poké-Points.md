@@ -130,8 +130,8 @@ You can see all your skins with the !myskins command.
 | Galaxy Dragonair | ![Galaxy Dragonair](https://github.com/pokebotred/pokebotwiki/blob/master/media/galaxy_dragonair.png?raw=true) | 10% chance to evade damaging attacks | 300 PKP |
 | Mega Blastoise | ![Mega Blastoise](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_blastoise.png?raw=true) | Water attacks always deal 2 x damage | 300 PKP |
 | Mega Venusaur | ![Mega Venusaur](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_venusaur.png?raw=true) | Grass attacks always deal 2 x damage | 300 PKP |
-| Mega Charizard | ![Mega Charizard](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_charizard.png?raw=true) | Fire and dragon attacks always deal 2 x damage. Attacks towards Mega Mewtwo will not be weakened. | 300 PKP |
-| Mega Mewtwo | ![Mega Mewtwo](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_mewtwo.png?raw=true) | All attacks are weakened unless performed by Mega Charizard. | 350 PKP |
+| Mega Charizard | ![Mega Charizard](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_charizard.png?raw=true) | Fire and dragon attacks always deal 2 x damage. Attacks towards Mega Mewtwo are super effective. | 400 PKP |
+| Mega Mewtwo | ![Mega Mewtwo](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_mewtwo.png?raw=true) | All attacks are weakened unless performed by Mega Charizard. Attacks towards Mega Charizard are weakened. | 400 PKP |
 
 ## Items
 
