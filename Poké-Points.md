@@ -113,11 +113,6 @@ You can see all your skins with the !myskins command.
 | Cute Pikachu | ![Cute Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/cute_pikachu.png?raw=true) | 10% higher chance to love you during battle **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 250 PKP |
 | Cool Squirtle | ![Cool Squirtle](https://github.com/pokebotred/pokebotwiki/blob/master/media/cool_squirtle.png?raw=true) | Opponent's pokémon may not attack because of intimidation | 250 PKP |
 | Team Rocket Meowth | ![Team Rocket Meowth](https://github.com/pokebotred/pokebotwiki/blob/master/media/team_rocket_meowth.png?raw=true) | When part of your team there is a 10% higher chance to catch a pokémon | 200 PKP |
-
-### Skins That Are Coming Soon
-
-| Skin | Image | Ability | Price (PKP) |
-|---|---|---|---|
 | Libre Pikachu | ![Libre Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/libre_pikachu.png?raw=true) | Always deals 1.2 x damage - Mood damage is ignored. **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 150 PKP |
 | Oldschool Lapras | ![Oldschool Lapras](https://github.com/pokebotred/pokebotwiki/blob/master/media/oldschool_lapras.png?raw=true) | 10% chance to deal 2 x damage - with mood damage it can be 6 x damage | 150 PKP |
 | Baby Ho-Oh | ![Baby Ho-Oh](https://github.com/pokebotred/pokebotwiki/blob/master/media/baby_ho_oh.png?raw=true) | 10% higher chance to love you during battle | 200 PKP |
