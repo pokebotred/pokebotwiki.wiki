@@ -1,3 +1,11 @@
+## Patch 63 (7/31/2019)
+
+### • Fixed a critical security bug with merge - merging is now back for users.
+
+Backups are now done for merging properly too which means a merge can be reverted at anytime that an error happens during the merge etc.
+
+### • Fixed some bugs related to battle.
+
 ## Patch 62 (7/29/2019)
 
 ### • 14 new skins for Pokémons has been added.
