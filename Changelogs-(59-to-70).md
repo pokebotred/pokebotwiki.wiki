@@ -1,5 +1,7 @@
 ## Patch 63 (7/31/2019)
 
+This patch does not have any new features or any particular updates. It's a hot fixing update that just fixes bugs and critical issues.
+
 ### • Fixed a critical security bug with merge - merging is now back for users.
 
 Backups are now done for merging properly too which means a merge can be reverted at anytime that an error happens during the merge etc.
