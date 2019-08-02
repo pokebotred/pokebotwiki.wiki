@@ -54,4 +54,4 @@ This round is based on your pokémon and what moves it has.
 
 Poké Contest Post:
 
-![Calem](https://github.com/pokebotred/pokebotwiki/blob/master/media/contest.jpg?raw=true)
+![Calem](https://github.com/pokebotred/pokebotwiki/blob/master/media/contest2.jpg?raw=true)
