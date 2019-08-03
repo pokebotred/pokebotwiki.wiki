@@ -14,11 +14,10 @@ Getting 1st place in a contest gives you a total of 100 contest points in the cu
 
 Additionally you will retrieve a bonus of points depending on the contest level.
 
-A contest level of 5 has an additional bonus of 200 points.
-A contest level of 4 has an additional bonus of 150 points.
-A contest level of 3 has an additional bonus of 100 points.
-A contest level of 2 has an additional bonus of 50 points.
-A contest level of 1 has an additional bonus of 25 points.
+* A contest level of 5 has an additional bonus of 200 points.
+* A contest level of 4 has an additional bonus of 150 points.
+* A contest level of 3 has an additional bonus of 100 points.
+* A contest level of 2 has an additional bonus of 50 points.
 
 To receive a ribbon from a contest hall you must have a total of 1000 points in that particular contest hall.
 
