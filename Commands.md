@@ -331,14 +331,84 @@ If you've begun a merging process on Discord then this will finalize the merge f
 
 ### !team
 
+Will add a pokémon to your team at a specific index.
+
+```
+!team POKEMON INDEX
+```
+
+```
+!team Pikachu 2
+```
+
+The index can be 1 - 6 since you only have 6 pokémons per team.
+
 ### !removefromteam
+
+Removes a pokémon from your current team at a specific index.
+
+```
+!removefromteam INDEX
+```
+
+```
+!removefromteam 2
+```
 
 ### !setteam
 
+Sets your current team.
+
+```
+!setteam TEAM
+```
+
+The team you set can be 1 - 4 since you can have a maximum of 4 teams only.
+
+```
+!setteam 1
+```
+
 ### !sellpokemon
+
+Sells a pokémon for money.
+
+```
+!sellpokemon POKEMON
+```
+
+```
+!sellpokemon Gyarados
+```
 
 ### !sellitem
 
+Sells an item for money.
+
+```
+!sellitem ITEM
+```
+
+```
+!sellitem Poké Ball
+```
+
 ### !use
 
+Uses an item on a pokémon.
+
+```
+!use ITEM POKEMON
+```
+
+```
+!use Potion Geodude
+```
+
 ### !sellall
+
+Sells all your pokémons and items unless they are rare, shiny etc.
+
+```
+!sellall
+```
