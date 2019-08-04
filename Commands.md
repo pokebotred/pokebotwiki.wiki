@@ -255,13 +255,65 @@ If you've begun a merging process on Discord then this will finalize the merge f
 
 ### !mergeaccount
 
+Will begin the merge between two accounts. Use this if you ex. has been zucced and wants to merge your current user into a new one.
+
+```
+!mergeaccount TRAINERID
+```
+
+The trainer id must be of the new user you've created.
+
+```
+!mergeaccount 83949319
+```
+
 ### !info
+
+Shows info about your user.
+
+```
+!info
+```
 
 ### !showteams
 
+Shows your current teams or a specific team.
+
+```
+!showteams
+!showteams TEAM
+```
+
+```
+!showteams
+!showteams 2
+```
+
 ### !pokestore
 
+Buys something from the Poké Store using Poké Points.
+
+```
+!buy ITEM
+```
+
+```
+!buy Ash
+```
+
 ### !skin
+
+Changes the skin to a skin the pokémon currently owns or a skin that you currently own on the user.
+
+Note that if the skin is on your user then it will be removed and the pokémon will own the skin.
+
+You cannot transfer the skin from the pokémon to another pokémon etc.
+
+A pokémon with a skin cannot evolve either!
+
+```
+!skin POKEMON SKIN
+```
 
 ### !money
 
