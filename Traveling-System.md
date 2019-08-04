@@ -16,6 +16,8 @@ A wild post can contain the following:
 * A trainer (30%)
 * An item (10%)
 
+The type of the pokémon as well trainer all depends on the area and it tries to fit the area ex. if you are in the ocean then water pokémons, swimmers etc. are the ones to show.
+
 ## Town
 
 A town post can contain the following
