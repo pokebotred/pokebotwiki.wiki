@@ -26,4 +26,6 @@ After that you can use Discord as much as you want in the #pokebot-bot channel.
 
 You can find our Discord here:
 
-https://discord.gg/wHGkYpG
+https://discord.gg/wHGkYpG (News Bot 1926's Discord - since we own that too.)
+
+![Discord](https://github.com/pokebotred/pokebotwiki/blob/master/media/discordimage.png?raw=true)
