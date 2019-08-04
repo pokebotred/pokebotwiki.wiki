@@ -34,11 +34,83 @@ Certain guides explains them much more in detail.
 
 ### !discord
 
-### !discord
+### !merge
+
 ## Discord Commands
 
+### !mergeaccount
 
+### !info
 
+### !showteams
+
+### !pokestore
+
+### !skin
+
+### !money
+
+### !badges
+
+### !badgesall
+
+### !freegift
+
+### !inventory
+
+### !tms
+
+### !sellall
+
+### !pokemonsall
+
+### !pokemonsexcel
+
+### !pokemons
+
+### !pokedex
+
+### !baseinfo
+
+### !setbattleitems
+
+### !trade
+
+### !tradeadd
+
+### !tradecancel
+
+### !tradeaccept
+
+### !stats
+
+### !friendship
+
+### !setdefaultfilter
+
+### !setdefaultsort
+
+### !setmove
+
+### !clearmove
+
+### !cleardefaultfilter
+
+### !cleardefaultsort
+
+### !removemove
+
+### !swap
+
+### !clearteam
+
+### !avatar
+
+### !myavatars
+
+### !myskins
+
+### !ribbons
 
 ## Shared Commands (Both Facebook And Discord)
 
