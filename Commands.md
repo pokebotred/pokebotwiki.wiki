@@ -6,23 +6,184 @@ Certain guides explains them much more in detail.
 
 ###  !hatch
 
+Can be used once per post and will attempt to hatch one of your eggs that you currently hold in your inventory.
+
 ### !changestarter
+
+Changes your starter if you haven't already changed it in the past.
+
+Also your starter must be below level 20.
+
+This will not change an evolved starter!
+
+```
+!changestarter NEWSTART
+```
+
+```
+!changestarter Chikorita
+```
 
 ### !catch (!catch1 / !catch2)
 
+Will attempt to catch a pokémon.
+
+```
+!catch1
+!catch2
+```
+
+!catch1 is for the pokémon shown on the left.
+
+!catch2 is for the pokémon shown on the right.
+
+### !battlepoke (!battlepoke1 / !battlepoke2)
+
+Battles a pokémon.
+
+```
+!battlepoke1
+!battlepoke2
+```
+
+Aliases:
+
+```
+!fightpoke1
+!fightpoke2
+!combatpoke1
+!combatpoke2
+!attackpoke1
+!attackpoke2
+```
+
+!battlepoke1 is for battling the pokémon on the left.
+
+!battlepoke2 is for battling the pokémon on the right.
+
+You can also set your team by using the TEAM_INDEX argument.
+
+```
+!battlepoke1 2
+```
+
 ### !battletrainer (!battletrainer1 / !battletrainer2)
 
-### !battleleader (!battleleader1 / !battleleader2)
+Battles a trainer.
+
+```
+!battletrainer1
+!battletrainer2
+!battletrainer1 TEAM_INDEX
+!battletrainer2 TEAM_INDEX
+```
+
+Aliases:
+
+```
+!fighttrainer1
+!fighttrainer2
+!combattrainer1
+!combattrainer2
+!attacktrainer1
+!attacktrainer2
+```
+
+!battletrainer1 is for battling the trainer on the left.
+
+!battletrainer2 is for battling the trainer on the right.
+
+You can also set your team by using the TEAM_INDEX argument.
+
+```
+!battletrainer1 2
+```
+
+### !battleleader
+
+Battles the current gym leader.
+
+```
+!battleleader
+```
+
+Aliases:
+
+```
+!fightleader
+!combatleader
+!attackleader
+```
+
+You can also set your team by using the TEAM_INDEX argument.
+
+```
+!battleleader 2
+```
 
 ### !battleplayer
 
+Battles the specified player.
+
+```
+!battleplayer TRAINERID
+```
+
+```
+!battleplayer 28384939002
+```
+
+Aliases:
+
+```
+!fightplayer
+!combatplayer
+!attackplayer
+```
+
 ### !give
+
+Gives a pokémon to the current day care.
+
+```
+!give POKEMON
+```
+
+```
+!give Pikachu
+```
 
 ### !take
 
+Takes your pokémon back from the Day Care (If you can afford to retrieve it back.)
+
+```
+!take POKEMON
+```
+
+```
+!take Pikachu
+```
+
 ### !join
 
+Joins the current contest with the specified pokémon.
+
+```
+!join POKEMON
+```
+
+```
+!join Mewtwo
+```
+
 ### !heal
+
+Heals all your pokémons if there is a poké center shown.
+
+```
+!heal
+```
 
 ### !resetuser
 
