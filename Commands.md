@@ -187,15 +187,69 @@ Heals all your pokémons if there is a poké center shown.
 
 ### !resetuser
 
+Resets your user. This may only be used once every 24 hours.
+
 ### !buy
+
+Buys an item from the current shown Poké Mart or Poké Mall.
+
+```
+!buy ITEM
+!buy ITEM AMOUNT
+```
+
+```
+!buy Poké Ball
+!buy Thunder Stone 3
+```
 
 ### !pickup
 
+Picks up an item if there is an item post.
+
+```
+!pickup
+```
+
 ### !referal
+
+Gives a referal point to another player. The player you give it to must have played for at least 1 day.
+
+When a player receives 10 referal points they get a small gift.
+
+```
+!referal TRAINERID
+```
+
+```
+!referal 2239191914
+```
 
 ### !discord
 
+Begins authentication for Discord.
+
+```
+!discord DISCORDUSERNAME
+```
+
+**IMPORTANT: YOU MUST INCLUDE THE #XXXX PART OF YOUR USERNAME FROM DISCORD**
+
+```
+!discord JohnDoe#2123
+```
+
 ### !merge
+
+If you've begun a merging process on Discord then this will finalize the merge from that account into this account.
+
+```
+!merge TRAINERID
+```
+
+```
+!merge 12939491
+```
 
 ## Discord Commands
 
