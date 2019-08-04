@@ -1,77 +1,79 @@
-List all guides here ...
+Here are a complete list of guides and documentation for Pokébot and Pokébot V2.
+
+We recommend you to *read* **all** of the guides to make sure you understand Pokébot properly.
 
 ## Beginner Guides
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9bot-VS-Pok%C3%A9bot-V2
+[Pokébot VS Pokébot V2](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9bot-VS-Pok%C3%A9bot-V2)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Commands
+[Commands](https://github.com/pokebotred/pokebotwiki/wiki/Commands)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Discord-Authentication
+[Starting Your Journey](https://github.com/pokebotred/pokebotwiki/wiki/Starting-Your-Journey)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Post-Layout
+[Discord Authentication](https://github.com/pokebotred/pokebotwiki/wiki/Discord-Authentication)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Referal-System
+[Post Layout](https://github.com/pokebotred/pokebotwiki/wiki/Post-Layout)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Starting-Your-Journey
+[Traveling System](https://github.com/pokebotred/pokebotwiki/wiki/Traveling-System)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Traveling-System
+[Referal System](https://github.com/pokebotred/pokebotwiki/wiki/Referal-System)
 
 ## Users
 
-https://github.com/pokebotred/pokebotwiki/wiki/Patreon-(And-Benefits)
+[Team Management](https://github.com/pokebotred/pokebotwiki/wiki/Team-Management)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
+[Ranks, Stars And Top Players](https://github.com/pokebotred/pokebotwiki/wiki/Ranks,-Stars-And-Top-Players)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Ranks,-Stars-And-Top-Players
+[Patreon (And Benefits)](https://github.com/pokebotred/pokebotwiki/wiki/Patreon-(And-Benefits))
 
-https://github.com/pokebotred/pokebotwiki/wiki/Team-Management
+[Player Avatars](https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars)
 
 ## Pokémons
 
-https://github.com/pokebotred/pokebotwiki/wiki/Evolutions
+[Pokémon Battles](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9mon-Battles)
 
-https://github.com/pokebotred/pokebotwiki/wiki/EXP-And-Leveling
+[Pokémon Catching](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9mon-Catching)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Friendship-And-Moods
+[EXP And Leveling](https://github.com/pokebotred/pokebotwiki/wiki/EXP-And-Leveling)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9dex
+[Evolutions](https://github.com/pokebotred/pokebotwiki/wiki/Evolutions)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9mon-Battles
+[Pokédex](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9dex)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9mon-Catching
+[Friendship And Moods](https://github.com/pokebotred/pokebotwiki/wiki/Friendship-And-Moods)
 
 ## Trainers
 
-https://github.com/pokebotred/pokebotwiki/wiki/Trainer-Battles
+[Trainer Battles](https://github.com/pokebotred/pokebotwiki/wiki/Trainer-Battles)
 
 ## Battling
 
-https://github.com/pokebotred/pokebotwiki/wiki/Battling-(Mechanics)
+[Battling (Mechanics)](https://github.com/pokebotred/pokebotwiki/wiki/Battling-(Mechanics))
 
-https://github.com/pokebotred/pokebotwiki/wiki/Ash-And-Gary
+[Gyms](https://github.com/pokebotred/pokebotwiki/wiki/Gyms)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Elite-Four
+[Ash And Gary](https://github.com/pokebotred/pokebotwiki/wiki/Ash-And-Gary)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Gyms
+[Elite Four](https://github.com/pokebotred/pokebotwiki/wiki/Elite-Four)
 
 ## Economy
 
-https://github.com/pokebotred/pokebotwiki/wiki/Economy-And-Currencies
+[Economy And Currencies](https://github.com/pokebotred/pokebotwiki/wiki/Economy-And-Currencies)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Marts-And-Pok%C3%A9-Malls
+[Poké Points](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points
+[Poké Marts And Poké Malls](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Marts-And-Pok%C3%A9-Malls)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Selling-(Pok%C3%A9mons-And-Items)
+[Selling (Pokémons And Items)](https://github.com/pokebotred/pokebotwiki/wiki/Selling-(Pok%C3%A9mons-And-Items))
 
 ## Items
 
-https://github.com/pokebotred/pokebotwiki/wiki/Items
+[Items](https://github.com/pokebotred/pokebotwiki/wiki/Items)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Moves-(TMs)
+[Moves (TMs)](https://github.com/pokebotred/pokebotwiki/wiki/Moves-(TMs))
 
 ## Advanced
 
-https://github.com/pokebotred/pokebotwiki/wiki/Day-Care-and-Breeding
+[Day Care And Breeding](https://github.com/pokebotred/pokebotwiki/wiki/Day-Care-and-Breeding)
 
-https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Contests
+[Poké Contests](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Contests)
