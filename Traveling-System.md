@@ -12,27 +12,27 @@ After that it repeats from the beginning.
 
 A wild post can contain the following:
 
-* A wild pokémon
-* A trainer
-* An item
+* A wild pokémon (60%)
+* A trainer (30%)
+* An item (10%)
 
 ## Town
 
 A town post can contain the following
 
 * A Poké Center (100%)
-* Gym (If the town has a gym)
-* Contest (If the town has a contest hall)
-* Poké Mart (Sells either pokéballs / potions OR stones)
+* Gym (If the town has a gym) (50% | 25% if the town has a contest hall as well)
+* Contest (If the town has a contest hall) (50% | 25% if the town has a gym as well)
+* Poké Mart (Sells either pokéballs / potions OR stones) (100% | 50% if the town has a gym or contest hall)
 
 ## City
 
 A city post can contain the following
 
 * A Poké Center (100%)
-* Gym (If the city has a gym)
-* Contest (If the city has a contest hall)
-* Poké Mall (Sells either boost items or TMs)
+* Gym (If the city has a gym) (50% | 25% if the city has a contest hall as well)
+* Contest (If the city has a contest hall) (50% | 25% if the city has a gym as well)
+* Poké Mall (Sells either boost items or TMs) (100% | 50% if the city has a gym or contest hall)
 
 ---
 
