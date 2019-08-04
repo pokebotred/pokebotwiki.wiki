@@ -1,14 +1,39 @@
 List all guides here ...
 
-https://github.com/pokebotred/pokebotwiki/wiki/Ash-And-Gary
-
-https://github.com/pokebotred/pokebotwiki/wiki/Battling-(Mechanics)
+## Beginner Guides
 
 https://github.com/pokebotred/pokebotwiki/wiki/Commands
 
+https://github.com/pokebotred/pokebotwiki/wiki/Discord-Authentication
+
+## Pokémons
+
+## Trainers
+
+## Battling
+
+https://github.com/pokebotred/pokebotwiki/wiki/Battling-(Mechanics)
+
+https://github.com/pokebotred/pokebotwiki/wiki/Ash-And-Gary
+
+https://github.com/pokebotred/pokebotwiki/wiki/Elite-Four
+## Economy
+
+https://github.com/pokebotred/pokebotwiki/wiki/Economy-And-Currencies
+
+## Items
+
+## Advanced
+
 https://github.com/pokebotred/pokebotwiki/wiki/Day-Care-and-Breeding
 
-https://github.com/pokebotred/pokebotwiki/wiki/Discord-Authentication
+https://github.com/pokebotred/pokebotwiki/wiki/Elite-Four
+
+
+
+
+
+
 
 https://github.com/pokebotred/pokebotwiki/wiki/Economy-And-Currencies
 
