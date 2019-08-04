@@ -317,67 +317,316 @@ A pokémon with a skin cannot evolve either!
 
 ### !money
 
+Shows your current money.
+
+```
+!money
+```
+
 ### !badges
+
+Shows your current badges.
+
+```
+!badges
+```
 
 ### !badgesall
 
+Shows your current badges including images.
+
+```
+!badgesall
+```
+
 ### !freegift
+
+Gives you your daily free gift.
+
+```
+!freegift
+```
 
 ### !inventory
 
+Shows your inventory.
+
+```
+!inventory
+```
+
 ### !tms
 
-### !sellall
+Shows your TMs.
+
+```
+!tms
+```
 
 ### !pokemonsall
 
+Shows all your pokémons with their ids.
+
+```
+!pokemonsall
+```
+
 ### !pokemonsexcel
+
+Shows your pokémons in a format that is easily usable with ex. excel.
+
+```
+!pokemonsexcel
+```
 
 ### !pokemons
 
+Shows all your pokémons in a slimmed version that shows level and amount of duplicates.
+
+```
+!pokemons
+```
+
 ### !pokedex
+
+Shows your pokédex.
+
+```
+!pokedex
+```
 
 ### !baseinfo
 
+Shows all base info about a pokémon (returns a json file.)
+
+```
+!baseinfo POKEMON
+```
+
+```
+!baseinfo Pidgey
+```
+
 ### !setbattleitems
+
+Sets the type of battles your items should be used in.
+
+```
+!setbattleitems TYPE
+```
+
+```
+!setbattleitems pokemon
+!setbattleitems trainer
+!setbattleitems gym
+!setbattleitems player
+!setbattleitems none
+!setbattleitems all
+```
 
 ### !trade
 
+Begins a trade with another user.
+
+**WHEN TRADING YOU CANNOT DO ANYTHING ELSE!**
+
+```
+!trade TRAINERID
+```
+
+```
+!trade 288393139
+```
+
 ### !tradeadd
+
+Adds either a pokémon, an item or money to the trade.
+
+```
+!tradeadd POKEMON
+!tradeadd ITEM
+!tradeadd MONEY
+```
+
+```
+!tradeadd bb0450db-e0f9-4146-8b58-489812176b37"
+!tradeadd Poké Ball
+!tradeadd 200
+```
 
 ### !tradecancel
 
+Cancels your current trade.
+
+```
+!tradecancel
+```
+
 ### !tradeaccept
+
+Accepts the current trade.
+
+This must be used by both trade parties.
+
+```
+!tradeaccept
+```
 
 ### !stats
 
+Shows stats about a pokémon you own.
+
+```
+!stats POKEMON
+```
+
+```
+!stats Charizard
+```
+
 ### !friendship
+
+Shows the friendship a pokémon have.
+
+```
+!friendship POKEMON
+```
+
+```
+!friendship Eevee
+```
 
 ### !setdefaultfilter
 
+Sets the default filter for !pokemons, !pokemonsall and !pokemonsexcel
+
+```
+!setdefaultfilter FILTER VALUE
+```
+
+```
+!setdefaultfilter level>= 30
+```
+
 ### !setdefaultsort
+
+Sets the default sort for !pokemons, !pokemonsall and !pokemonsexcel
+
+```
+!setdefaultsort SORT
+```
+
+```
+!setdefaultsort level
+```
 
 ### !setmove
 
+Sets the favorite move of a pokémon.
+
+```
+!setmove POKEMON MOVE
+```
+
+```
+!setmove Charizard Fire Blast
+```
+
 ### !clearmove
+
+Clears the favorite move of a pokémon.
+
+```
+!clearmove POKEMON
+```
+
+```
+!clearmove Blastoise
+```
 
 ### !cleardefaultfilter
 
+Clears the default filter for !pokemons, !pokemonsall and !pokemonsexcel.
+
+```
+!cleardefaultfilter
+```
+
 ### !cleardefaultsort
+
+Clears the default sort for !pokemons, !pokemonsall and !pokemonsexcel
+
+```
+!cleardefaultsort
+```
 
 ### !removemove
 
+Removes a move from a pokémon.
+
+```
+!removemove POKEMON MOVE
+```
+
+```
+!removemove Pikachu Growl
+```
+
 ### !swap
+
+Swaps two pokémons from your team with each other.
+
+```
+!swap INDEX INDEX
+```
+
+```
+!swap 1 2
+```
 
 ### !clearteam
 
+Clears your current team so it's empty for pokémons.
+
+```
+!clearteam
+```
+
 ### !avatar
+
+Sets your current avatar.
+
+```
+!avatar AVATAR
+```
+
+```
+!avatar Cynthia
+```
 
 ### !myavatars
 
+Shows your current avatars.
+
+```
+!myavatars
+```
+
 ### !myskins
 
+Shows your current skins.
+
+```
+!myskins
+```
+
 ### !ribbons
+
+Shows your current ribbons.
+
+```
+!ribbons
+```
 
 ## Shared Commands (Both Facebook And Discord)
 
