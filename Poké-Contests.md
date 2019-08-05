@@ -23,7 +23,7 @@ To receive a ribbon from a contest hall you must have a total of 1000 points in 
 
 Moves has the same contest abilities in the games except for that there are no combination moves.
 
-Additionally if you use a skin on the pokémon in the contest that matches the type of contest then it'll give you a little boost in winning. You can also boost by feeding your Pokémon Pokécubes and other minor things.
+Additionally if you use a skin on the pokémon in the contest that matches the type of contest then it'll give you a little boost in winning. You can also boost by feeding your Pokémon Pokéblocks and other minor things.
 
 There are 2 rounds in a contest - Primary Judging and Secondary Judging.
 
