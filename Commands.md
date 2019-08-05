@@ -628,6 +628,32 @@ Shows your current ribbons.
 !ribbons
 ```
 
+### !contest
+
+Shows your contest points for each contest hall you have at least 1 win at.
+
+```
+!contest
+```
+
+### !daycare
+
+Shows information about the day care and what pokémons you have in it etc.
+
+This can also be used to check whether there is an egg or not.
+
+```
+!daycare
+```
+
+### !trainerid
+
+Just gives you the current trainer id associated with your Discord user.
+
+```
+!trainerid
+```
+
 ## Shared Commands (Both Facebook And Discord)
 
 ### !team
