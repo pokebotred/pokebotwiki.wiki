@@ -16,7 +16,7 @@ To place a Pokémon simply use the **!give** command on a day care post and to r
 
 There is an initial cost of 250p to retrieve a pokémon and an additional 600p per level it has increased.
 
-Two pokémons in the day care will automatically breed if able to with a 10% chance per 6 hours they are in there.
+Two pokémons in the day care will automatically breed if able to with a 15% chance per 6 hours they are in there.
 
 There can only be one egg at a time.
 
