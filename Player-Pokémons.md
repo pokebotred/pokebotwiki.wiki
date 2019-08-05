@@ -167,3 +167,14 @@ There are the following filters available.
 !pokemons friendship 200
 ```
 
+## Sort
+
+When filtering you can also sort the pokémons by stating a sort name.
+
+All sorts are the same as filter names except for **level** only having one variant that is **level** and not ex. **level>**.
+
+```
+!pokemons type water level
+```
+
+Will show only water types sorted by level from lowest to highest.
