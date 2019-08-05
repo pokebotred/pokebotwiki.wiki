@@ -24,6 +24,8 @@ We recommend you to *read* **all** of the guides to make sure you understand Pok
 
 [Team Management](https://github.com/pokebotred/pokebotwiki/wiki/Team-Management)
 
+[Player Pokémons](https://github.com/pokebotred/pokebotwiki/wiki/Player-Pokémons)
+
 [Ranks, Stars And Top Players](https://github.com/pokebotred/pokebotwiki/wiki/Ranks,-Stars-And-Top-Players)
 
 [Patreon (And Benefits)](https://github.com/pokebotred/pokebotwiki/wiki/Patreon-(And-Benefits))
