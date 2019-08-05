@@ -38,37 +38,49 @@ Where **type** is the filter and **water** is the value.
 
 There are the following filters available.
 
-## level> (Level must be above)
+## level>
+
+Level must be above.
 
 ```
 !pokemons level> 40
 ```
 
-## level>= (Level must be above or equal)
+## level>=
+
+Level must be above or equal.
 
 ```
 !pokemons level>= 50
 ```
 
-## level< (Level must be below)
+## level<
+
+Level must be below.
 
 ```
 !pokemons level< 20
 ```
 
-## level<= (Level must be below or equal)
+## level<=
+
+Level must be below or equal.
 
 ```
 !pokemons level<= 25
 ```
 
-## level (Same as level>=)
+## level
+
+Same as level>=.
 
 ```
 !pokemons level 50
 ```
 
 ## shiny
+
+Filters whether pokémons are shiny or not.
 
 ```
 !pokemons shiny true
@@ -77,11 +89,15 @@ There are the following filters available.
 
 ## toughness
 
+Filters by toughness.
+
 ```
 !pokemons toughness 10
 ```
 
 ## beauty
+
+Filters by beauty.
 
 ```
 !pokemons beauty 10
@@ -89,11 +105,15 @@ There are the following filters available.
 
 ## cleverness
 
+Filters by cleverness.
+
 ```
 !pokemons cleverness 10
 ```
 
 ## cuteness
+
+Filters by cuteness.
 
 ```
 !pokemons cuteness 10
@@ -101,11 +121,15 @@ There are the following filters available.
 
 ## coolness
 
+Filters by coolness.
+
 ```
 !pokemons coolness 10
 ```
 
 ## type
+
+Filters by type.
 
 ```
 !pokemons type water
@@ -113,11 +137,15 @@ There are the following filters available.
 
 ## !type
 
+Filters by type not matching.
+
 ```
 !pokemons !type water
 ```
 
 ## attack
+
+Filters by attack.
 
 ```
 !pokemons attack 100
@@ -125,11 +153,15 @@ There are the following filters available.
 
 ## defense
 
+Filters by defense.
+
 ```
 !pokemons defense 100
 ```
 
 ## speed
+
+Filters by speed.
 
 ```
 !pokemons speed 100
@@ -137,17 +169,23 @@ There are the following filters available.
 
 ## specialattack
 
+Filters by special-attack.
+
 ```
 !pokemons specialattack 100
 ```
 
 ## specialdefense
 
+Filters by special-defense.
+
 ```
 !pokemons specialdefense 100
 ```
 
 ## evolved
+
+Filters by whether the pokémons are evolved or not.
 
 ```
 !pokemons evolved true
@@ -156,6 +194,8 @@ There are the following filters available.
 
 ## baby
 
+Filters by whether the pokémons are babies or not.
+
 ```
 !pokemons baby true
 !pokemons baby false
@@ -163,8 +203,19 @@ There are the following filters available.
 
 ## friendship
 
+Filters by friendship.
+
 ```
 !pokemons friendship 200
+```
+
+## duplicate
+
+Filters by whether pokémons are duplicated or not.
+
+```
+!pokemons duplicate true
+!pokemons duplicate false
 ```
 
 ## Sort
