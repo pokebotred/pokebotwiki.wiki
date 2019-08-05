@@ -1,3 +1,5 @@
+*Note: This is still being updated.*
+
 Here are a complete list of guides and documentation for Pokébot and Pokébot V2.
 
 We recommend you to *read* **all** of the guides to make sure you understand Pokébot properly.
