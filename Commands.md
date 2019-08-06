@@ -165,6 +165,18 @@ Takes your pokémon back from the Day Care (If you can afford to retrieve it bac
 !take Pikachu
 ```
 
+### !takenochanges
+
+Takes your pokémons out from the day care for free but no levels etc. are applied.
+
+```
+!takenochanges POKEMON
+```
+
+```
+!takenochanges Pikachu
+```
+
 ### !join
 
 Joins the current contest with the specified pokémon.
