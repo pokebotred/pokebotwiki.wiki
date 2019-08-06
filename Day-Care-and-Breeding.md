@@ -24,6 +24,18 @@ You can do that with the **!takenochanges** command.
 !takenochanges Pikachu
 ```
 
+You can also set a limit on how many levels your pokémons can level up in the day care. This can help avoiding a high price when attempting to retrieve the pokémon again. This can be done on Discord using the `!setdaycarelimit` command.
+
+```
+!setdaycarelimit LIMIT
+```
+
+Ex.
+
+```
+!setdaycarelimit 10
+```
+
 Two pokémons in the day care will automatically breed if able to with a 15% chance per 6 hours they are in there.
 
 There can only be one egg at a time.
