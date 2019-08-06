@@ -407,6 +407,32 @@ Shows your pokédex.
 !pokedex
 ```
 
+### !nickname
+
+Will set the nickname of a pokémon. (Nicknames only show on Discord.)
+
+```
+!nickname POKEMON NICKNAME
+```
+
+```
+!nickname Pikachu Cool Name
+```
+
+**Please note that offensive nicknames may get you banned and/or retrieve some other penalties.**
+
+### !clearnickname
+
+Will clear the nickname of a pokémon.
+
+```
+!clearnickname POKEMON
+```
+
+```
+!clearnickname Pikachu
+```
+
 ### !baseinfo
 
 Shows all base info about a pokémon (returns a json file.)
