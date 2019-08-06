@@ -36,6 +36,8 @@ Ex.
 !setdaycarelimit 10
 ```
 
+**Pokémons will lose 1 friendship point per hour they are left in the day care regardless if you use !take or !takenochanges.**
+
 Two pokémons in the day care will automatically breed if able to with a 15% chance per 6 hours they are in there.
 
 There can only be one egg at a time.
