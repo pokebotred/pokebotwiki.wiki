@@ -16,6 +16,14 @@ To place a Pokémon simply use the **!give** command on a day care post and to r
 
 There is an initial cost of 250p to retrieve a pokémon and an additional 600p per level it has increased.
 
+If you cannot afford to take your Pokémon out then you can take it out for free but no changes will be applied to it such as gained levels etc.
+
+You can do that with the **!takenochanges** command.
+
+```
+!takenochanges Pikachu
+```
+
 Two pokémons in the day care will automatically breed if able to with a 15% chance per 6 hours they are in there.
 
 There can only be one egg at a time.
@@ -32,7 +40,7 @@ To retrieve an egg simply use the **!take** command but instead of specifying a 
 !take egg
 ```
 
-It's free to retrieve an egg.
+It costs 250p to retrieve an egg.
 
 Day Care Post:
 
