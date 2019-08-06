@@ -33,7 +33,7 @@ To see your teams or a specific team you can use the `!showteams` command.
 Will show all teams, while
 
 ```
-!shoteams 2
+!showteams 2
 ```
 
 Will only show your second team.
