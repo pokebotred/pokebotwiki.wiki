@@ -23,3 +23,17 @@ You can also swap two team members with teach other by specifying the two indexe
 ```
 !swap
 ```
+
+To see your teams or a specific team you can use the `!showteams` command.
+
+```
+!showteams
+```
+
+Will show all teams, while
+
+```
+!shoteams 2
+```
+
+Will only show your second team.
