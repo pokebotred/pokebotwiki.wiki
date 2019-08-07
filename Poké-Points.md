@@ -83,7 +83,7 @@ https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
 | Prof. Oak | ![Prof. Oak](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Oak.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Prof. Elm| ![Prof. Elm](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Elm.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Ash | ![Ash](https://github.com/pokebotred/pokebotwiki/blob/master/media/Ash.png?raw=true) | Higher evolution chance | 120 PKP |
-| Lance | ![Lance](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lance.png?raw=true) | Your dragon pokémons will deal 1.5 x times | 150 PKP |
+| Lance | ![Lance](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lance.png?raw=true) | Your dragon pokémons will deal 1.5 x times (Not in effect for Mega Charizard) | 150 PKP |
 | Giovanni | ![Giovanni](https://github.com/pokebotred/pokebotwiki/blob/master/media/Giovanni.png?raw=true) | Double money rewards from battles (1/200 chance to pickup PKP.) | 150 PKP |
 | Jessie| ![Jessie](https://github.com/pokebotred/pokebotwiki/blob/master/media/Jessie.png?raw=true) | 15% higher catch rate | 200 PKP |
 | James | ![James](https://github.com/pokebotred/pokebotwiki/blob/master/media/James.png?raw=true) | 15% higher catch rate | 200 PKP |
@@ -125,7 +125,7 @@ You can see all your skins with the !myskins command.
 | Galaxy Dragonair | ![Galaxy Dragonair](https://github.com/pokebotred/pokebotwiki/blob/master/media/galaxy_dragonair.png?raw=true) | 10% chance to evade damaging attacks and all dragon attacks deal 2 x damage. | 300 PKP |
 | Mega Blastoise | ![Mega Blastoise](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_blastoise.png?raw=true) | Water attacks always deal 2 x damage | 300 PKP |
 | Mega Venusaur | ![Mega Venusaur](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_venusaur.png?raw=true) | Grass attacks always deal 2 x damage | 300 PKP |
-| Mega Charizard | ![Mega Charizard](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_charizard.png?raw=true) | Fire and dragon attacks always deal 2 x damage. Attacks towards Mega Mewtwo are super effective. | 400 PKP |
+| Mega Charizard | ![Mega Charizard](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_charizard.png?raw=true) | Fire and dragon attacks always deal 2 x damage. Attacks towards Mega Mewtwo are super effective. Damage effect from Lance not included. | 400 PKP |
 | Mega Mewtwo | ![Mega Mewtwo](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_mewtwo.png?raw=true) | All attacks are weakened unless performed by Mega Charizard. Attacks towards Mega Charizard are weakened. | 400 PKP |
 
 ## Items
