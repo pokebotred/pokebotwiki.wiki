@@ -83,7 +83,7 @@ https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
 | Prof. Oak | ![Prof. Oak](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Oak.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Prof. Elm| ![Prof. Elm](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Elm.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Ash | ![Ash](https://github.com/pokebotred/pokebotwiki/blob/master/media/Ash.png?raw=true) | Higher evolution chance | 120 PKP |
-| Lance | ![Lance](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lance.png?raw=true) | Your dragon pokémons will deal 1.5 x times (Not in effect for Mega Charizard) | 150 PKP |
+| Lance | ![Lance](https://github.com/pokebotred/pokebotwiki/blob/master/media/Lance.png?raw=true) | Your dragon pokémons will deal 1.5 x times (Not in effect for Mega Charizard and Galaxy Dragonair) | 150 PKP |
 | Giovanni | ![Giovanni](https://github.com/pokebotred/pokebotwiki/blob/master/media/Giovanni.png?raw=true) | Double money rewards from battles (1/200 chance to pickup PKP.) | 150 PKP |
 | Jessie| ![Jessie](https://github.com/pokebotred/pokebotwiki/blob/master/media/Jessie.png?raw=true) | 15% higher catch rate | 200 PKP |
 | James | ![James](https://github.com/pokebotred/pokebotwiki/blob/master/media/James.png?raw=true) | 15% higher catch rate | 200 PKP |
@@ -122,7 +122,7 @@ You can see all your skins with the !myskins command.
 | Birthday Togepi | ![Birthday Togepi](https://github.com/pokebotred/pokebotwiki/blob/master/media/birthday_togepi.png?raw=true) | Double rewards when using !freegift if Togepi loves you and is a part of your team. | 250 PKP |
 | Princess Eevee | ![Princess Eevee](https://github.com/pokebotred/pokebotwiki/blob/master/media/princess_eevee.png?raw=true) | The opponent may fall in love with your Eevee which will cause them not to do anything when it's their turn. | 250 PKP |
 | Pop Star Pikachu | ![Pop Star Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/pop_star_pikachu.png?raw=true) | The opponent may fall in love with your Pikachu which will cause them not to do anything when it's their turn. **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 250 PKP |
-| Galaxy Dragonair | ![Galaxy Dragonair](https://github.com/pokebotred/pokebotwiki/blob/master/media/galaxy_dragonair.png?raw=true) | 10% chance to evade damaging attacks and all dragon attacks deal 2 x damage. | 300 PKP |
+| Galaxy Dragonair | ![Galaxy Dragonair](https://github.com/pokebotred/pokebotwiki/blob/master/media/galaxy_dragonair.png?raw=true) | 10% chance to evade damaging attacks and all dragon attacks deal 2 x damage. Damage effect from Lance not included. | 300 PKP |
 | Mega Blastoise | ![Mega Blastoise](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_blastoise.png?raw=true) | Water attacks always deal 2 x damage | 300 PKP |
 | Mega Venusaur | ![Mega Venusaur](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_venusaur.png?raw=true) | Grass attacks always deal 2 x damage | 300 PKP |
 | Mega Charizard | ![Mega Charizard](https://github.com/pokebotred/pokebotwiki/blob/master/media/mega_charizard.png?raw=true) | Fire and dragon attacks always deal 2 x damage. Attacks towards Mega Mewtwo are super effective. Damage effect from Lance not included. | 400 PKP |
