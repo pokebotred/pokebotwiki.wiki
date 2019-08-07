@@ -28,7 +28,7 @@ Certain locations has a boosted chance of showing a legendary while all legendar
 | Terra Cave  | 1/4000  | Groudon  | 100% |
 | Far Away Island  | 1/4000  | Mew  | 100%  |
 
-**Legendaries such as Entei etc. are can only show by the 1/2000 chance anywhere.**
+**Legendaries such as Entei etc. can only show by the 1/2000 chance anywhere.**
 
 # Shiny Pokémons
 
