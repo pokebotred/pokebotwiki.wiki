@@ -206,3 +206,20 @@ This quest can only be completed on a Friday when a Lapras shows in Union Cave.
 This is also the only place to retrieve Lapras after the quest update.
 
 You must have the **FOG BADGE** in order to interact with Lapras.
+
+## Red (The Final Quest)
+
+This quest can be completed for each stage Gary has.
+
+**Location**: Mt. Silver
+
+**Reward**:
+
+* 100000p
+* 10 Quest Points
+
+Beat Red to complete this quest. All his pokémons are level 100.
+
+**This quest cannot be completed until you have all badges and completed the elite four for all regions.**
+
+*Note: You cannot fight him unless you meet the requirements.*
