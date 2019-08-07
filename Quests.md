@@ -111,7 +111,7 @@ You must defeat one of the **ROCKET EXECUTIVES** at this location to complete th
 
 **This quest cannot be completed until you have 7 badges in Johto.**
 
-*Note: You must have the **RAINBOW WING** (**HO-OH**) or **SILVER WING** (**LUGIA**) to catch **HO-OH** and **LUGIA**, otherwise catching them will fail 100%.
+*Note: You must have the **RAINBOW WING** (**HO-OH**) or **SILVER WING** (**LUGIA**) to catch **HO-OH** and **LUGIA**, otherwise catching them will fail 100%.*
 
 ## Frozen Poké Ball
 
