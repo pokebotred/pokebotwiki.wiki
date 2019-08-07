@@ -1,3 +1,81 @@
+## Patch 64 - Patch 68 (8/5/2019 - 8/7/2019)
+
+### • This update introduces Pokébot V2.
+
+This is probably the biggest patch and change up until now and thus it was split over multiple days and multiple patches.
+
+### • Travel System
+
+The travel system ensures you will have a Journey throughout the Kanto, Johto and Hoenn region.
+
+This allows you to shape your own adventure!
+
+### • Multi-interaction Posts
+
+There are now always 2 interactions per post instead of 1 as in the past. Certain posts are limited to 1 interaction BUT allows you to choose which part to interact with.
+
+### • Day Care / Breeding has been implemented.
+
+### • Contest Halls
+
+Similar to gyms, contest halls will show up for towns/cities that have them. They work similar to contests in the games and includes move combinations etc.
+
+Also simiar to gyms you win ribbons when you have a specified amount of contest point for a specific contest hall.
+
+You can check your ribbons with the `!ribbons` command and you can see your contest points for each contest hall you have participated in using the `!contest` command.
+
+There are a total of 24 ribbons.
+
+### • Nicknames (Discord Only)
+
+### • Gyms now only spawn for the town/city the gym is located in.
+
+### • You can now make sure a pokémon does not evolve by forcing it to never evolve.
+
+This is done with the `!noevolve` command. Using the command on a pokémon twice will negate the effect.
+
+### • !info now shows battle powers for each of your team which is a combination of their combat stats.
+
+### • New filters for !pokemons, !pokemonsall and !pokemonsexcel
+
+### • !badges has been slimmed down to not include graphics of the badges
+
+### • !badgesall will show the same information as !badges but will also include graphics for each badge.
+
+### • !info no longer shows teams.
+
+### • !showteams is the new command to see teams.
+
+### • Pokémons now have genders (Unless they're genderless) - This was required for breeding to work.
+
+### • There are no longer texts in posts as all vital information is visible in the photos posted.
+
+### • Battles no longer heal before/after.
+
+You can however revive a pokémon with potions (Potions can be used in Discord.)
+
+### • Poké Centers has been implemented.
+
+Every time a town or city shows there will **always** be a Poké Center which you can heal your pokémons with the !heal command.
+
+```
+!heal
+```
+
+### • Locations that have legendary pokémons in the game has a boosted chance of showing legendaries.
+
+Ex. Sky Pillar has a boosted chance of showing Rayquaza, Power Plant has a boosted chance of showing Zapdos etc.
+
+### • A few easter eggs known to people on Discord has been implemented.
+
+### • New move mechanics (Still a lot more to be implemented - so still please report missing move mechanics.)
+
+### • Transform now works.
+
+### • Tons of bug fixes including the "same-evolution" bug.
+
+### • Tons of security fixes.
+
 ## Patch 63 (7/31/2019)
 
 This patch does not have any new features or any particular updates. It's a hot fixing update that just fixes bugs and critical issues.
