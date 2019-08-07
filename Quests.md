@@ -97,6 +97,22 @@ You must defeat one of the **ROCKET EXECUTIVES** at this location to complete th
 
 **This quest cannot be completed until you have all 8 badges in Johto.**
 
+## The Goldenrod Radio Tower
+
+**Location**: Goldenrod City
+
+**Rewards**:
+
+* Either a **RAINBOW WING** or a **SILVER WING**.
+* 5000p
+* 4 Quest Points
+
+You must defeat one of the **ROCKET EXECUTIVES** at this location to complete the quest.
+
+**This quest cannot be completed until you have 7 badges in Johto.**
+
+*Note: You must have the **RAINBOW WING** or **SILVER WING** to catch **HO-OH** and **LUGIA**, otherwise catching them will fail 100%.
+
 ## Frozen Poké Ball
 
 **Location**: Johto - Ice Cave
