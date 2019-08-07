@@ -85,8 +85,8 @@ If you have over 10 pokémons in your pokédex then you can complete this quest 
 
 **Rewards**:
 
-* 1% chance of retrieving a **SHINY GYARADOS**.
-* HM07 (Whirlpool)
+* 0.1% chance of retrieving a **SHINY GYARADOS**.
+* HM06 (Whirlpool)
 * 2000p
 * 3 Quest Points
 
