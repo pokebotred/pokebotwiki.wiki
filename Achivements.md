@@ -24,7 +24,14 @@ Here are a list of all achievements and how get them.
 | BADGE COLLECTOR  | Have at least 1 badge.  |
 | BADGE MASTER  | Have all badges.  |
 | YEET  | **?**  |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| THUNDER SURFING  | **?**  |
+| SUPER STAR  | Achieve 10 stars for your user.  |
+| SHINY HUNTER  | Have at least 5 shiny pokémons.  |
+| SHINY MASTER  | Have at least 10 shiny pokémons.  |
+| QUEST BEGINNER  | Have at least 3 quest points.  |
+| QUEST EXPERT | Have at least 10 quest points.  |
+| QUEST MASTER  | Have at least 15 quest points.  |
+| TEAM ROCKET WILL NEVER WIN  | Save Johto from Team Rocket.  |
+| MYSTERY OF RED  | **?**  |
+
+*The list will be updated with new achievements over time.*
