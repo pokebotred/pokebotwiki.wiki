@@ -36,7 +36,8 @@ Here are a list of all achievements and how get them.
 | BREEDER  | Breed at least 1 pokémon.  |
 | EEVEELUTION | Have all the current eeveelutions.  |
 | NO RESPECT | Have a pokémon disrespect you. |
-| UNTOUCHABLE | Have your first pokémon solo a whole team of at least 4 pokémons. |
+| WHO'S GONNA STOP ME | Have your first pokémon solo a whole team of at least 3 pokémons. |
+| UNTOUCHABLE | Have your first pokémon solo a whole team of at least 6 pokémons. |
 
 
 
