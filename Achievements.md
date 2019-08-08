@@ -33,5 +33,6 @@ Here are a list of all achievements and how get them.
 | QUEST MASTER  | Have at least 15 quest points.  |
 | TEAM ROCKET WILL NEVER WIN  | Save Johto from Team Rocket.  |
 | MYSTERY OF RED  | **?**  |
+| BREEDER  | Breed at least 1 pokémon.  |
 
 *The list will be updated with new achievements over time.*
