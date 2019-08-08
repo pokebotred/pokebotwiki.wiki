@@ -36,7 +36,6 @@ Here are a list of all achievements and how get them.
 | BREEDER  | Breed at least 1 pokémon.  |
 | EEVEELUTION | Have all the current eeveelutions.  |
 | NO RESPECT | Have a pokémon disrespect you. |
-| TOO COOL | Have a **COOL SQUIRTLE** intimidate another pokémon. |
 
 
 
