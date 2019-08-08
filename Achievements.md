@@ -38,7 +38,7 @@ Here are a list of all achievements and how get them.
 | NO RESPECT | Have a pokémon disrespect you. |
 | WHO GON' STOP ME? | Have your first pokémon solo a whole team of at least 3 pokémons without losing health. |
 | UNTOUCHABLE | Have your first pokémon solo a whole team of at least 6 pokémons without losing health. |
-| GODLIKE | Have your first pokémon solo the **ELITE FOUR** without losing health. |
+| GODLIKE | Have your first pokémon solo the **ELITE FOUR**. Losing health is fine. |
 
 
 
