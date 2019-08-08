@@ -680,6 +680,10 @@ Shows information about the day care and what pokémons you have in it etc.
 
 This can also be used to check whether there is an egg or not.
 
+### !achievements
+
+Shows your achievements.
+
 ```
 !daycare
 ```
