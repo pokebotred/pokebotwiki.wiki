@@ -36,7 +36,7 @@ Here are a list of all achievements and how get them.
 | BREEDER  | Breed at least 1 pokémon.  |
 | EEVEELUTION | Have all the current eeveelutions.  |
 | NO RESPECT | Have a pokémon disrespect you. |
-| WHO'S GON' STOP ME? | Have your first pokémon solo a whole team of at least 3 pokémons without losing health. |
+| WHO GON' STOP ME? | Have your first pokémon solo a whole team of at least 3 pokémons without losing health. |
 | UNTOUCHABLE | Have your first pokémon solo a whole team of at least 6 pokémons without losing health. |
 | GODLIKE | Have your first pokémon solo the **ELITE FOUR** without losing health. |
 
