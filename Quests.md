@@ -9,7 +9,7 @@ Each quest you have completed gives a rank point boost of 1000.
 
 ## Captain Seasick
 
-**Location**: S.S. Anne
+**Location**: S.S. Anne (Vermilion City)
 
 **Rewards**:
 
