@@ -2,19 +2,28 @@ Here are a list of all achievements and how get them.
 
 | Achivement   | Description  |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| TRIPPED OVER MAGIKARP  | **?**  |
+| ROMANCE  | Another pokémon must fall in love with your **PRINCESS EEVEE** or **POP STAR PIKACHU**. |
+| ONE HIT KO!  | You must have a pokémon get **ONE HIT KO!** by another pokémon from **FISSURE**, **GUILLOTINE** or **HORN DRILL**.  |
+| TOO COOL  | Your **COOL SQUIRTLE** has intimidated another pokémon.  |
+| SEEK THERAPY  | Your pokémon has been very depressed in battle.  |
+| ETERNAL LOVE  | Your pokémon loved you in battle.  |
+|  BADASS | Your **BADASS PIKACHU** or **LIBRE PIKACHU** was badass in battle.  |
+| SHEDINJA TECHNIQUE  | Your Shedinja protected itself against an attack.  |
+| EEVEE LOVE  | You unlocked the **ELAINE** avatar.  |
+| PIKACHU LOVE  | You unlocked the **CHASE** avatar.  |
+| KANTO AIN'T GOT NOTHING ON ME  | Get all 8 Kanto badges.  |
+| JOHTO AIN'T GOT NOTHING ON ME  | Get all 8 Johto badges.  |
+| HOENN AIN'T GOT NOTHING ON ME  | Get all 8 Hoenn badges.  |
+| PATREON LOVE | Support us on Patreon. |
+| LEGENDARY HUNTER  | Have at least 5 legendary pokémons.  |
+| LEGENDARY MASTER  | Have at least 10 legendary pokémons  |
+| POKÉ COLLECTOR  | Have caught over 300 pokémons.  |
+| POKÉ HERO  | Be in the top 10  |
+| POKÉ MASTER  | Be rank 1  |
+| BADGE COLLECTOR  | Have at least 1 badge.  |
+| BADGE MASTER  | Have all badges.  |
+| YEET  | **?**  |
 |   |   |
 |   |   |
 |   |   |
