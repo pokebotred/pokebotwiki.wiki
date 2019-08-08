@@ -1,3 +1,15 @@
+## Patch 69 (8/8/2019)
+
+### • The bot now posts a meme every 8 hours.
+
+### • Ditto can now breed with all pokémons that have an egg-group capable of breeding.
+
+### • Gyms / Contests had their rate increased for Cities.
+
+### • Day Care had its rate decreased a tiny bit for towns / cities.
+
+### • Fixed some bugs with new command aliases.
+
 ## Patch 64 - Patch 68 (8/5/2019 - 8/7/2019)
 
 ### • This update introduces Pokébot V2.
