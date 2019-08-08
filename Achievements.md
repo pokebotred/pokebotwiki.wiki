@@ -34,5 +34,7 @@ Here are a list of all achievements and how get them.
 | TEAM ROCKET WILL NEVER WIN  | Save Johto from Team Rocket.  |
 | MYSTERY OF RED  | **?**  |
 | BREEDER  | Breed at least 1 pokémon.  |
+| EEVEELUTION | Have all the current eeveelutions.  |
+
 
 *The list will be updated with new achievements over time.*
