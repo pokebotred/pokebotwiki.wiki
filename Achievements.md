@@ -37,7 +37,7 @@ Here are a list of all achievements and how get them.
 | EEVEELUTION | Have all the current eeveelutions.  |
 | NO RESPECT | Have a pokémon disrespect you. |
 | TOO COOL | Have a **COOL SQUIRTLE** intimidate another pokémon. |
-| 
+
 
 
 *The list will be updated with new achievements over time.*
