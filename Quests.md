@@ -6,8 +6,7 @@ Note: You can only do each quest once!
 
 You complete a quest using the **!quest** command when the quest photo shows up.
 
-Each quest point you have gives a rank point boost of 500.
-Each quest you have completed gives a rank point boost of 1000.
+To see your quests use the `!quests` command.
 
 ## Captain Seasick
 
