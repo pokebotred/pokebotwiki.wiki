@@ -148,6 +148,8 @@ You must have the **MIND BADGE** to complete it.
 
 Talk to the dreaming scientist when his home shows up to complete the quest.
 
+You must have the **DYNAMO BADGE** to complete it.
+
 ## Helpless Girl
 
 **Location**: Saffron City
