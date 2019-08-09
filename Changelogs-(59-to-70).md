@@ -18,6 +18,8 @@ https://github.com/pokebotred/pokebotwiki/wiki/Achievements
 
 ### • Safari Zone has been added.
 
+### • HMs has been added and can be obtained through quests.
+
 ### • Fixed a lot of bugs.
 
 ## Patch 69 (8/8/2019)
