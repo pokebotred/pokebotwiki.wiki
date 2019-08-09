@@ -217,7 +217,7 @@ Beat Ash to complete this quest. His team's levels will be relative to yours.
 * Lapras (If you catch it)
 * 5 Quest Point
 
-This quest can only be completed on a Friday when a Lapras shows in Union Cave.
+This quest can only be completed on a Friday when a Lapras shows in Union Cave and if you catch it.
 
 This is also the only place to retrieve Lapras after the quest update.
 
