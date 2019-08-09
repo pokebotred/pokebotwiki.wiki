@@ -180,8 +180,6 @@ Defeat a **TEAM ROCKET GRUNT** for a 1% chance of retrieving a **POWER PLANT PAR
 
 ## Ash [N/A]
 
-This quest can be completed for each stage Ash has.
-
 **Location**: Anywhere in the wild.
 
 **Reward**:
@@ -196,8 +194,6 @@ Beat Ash to complete this quest. His team's levels will be relative to yours.
 *Note: You can still fight him but without receiving any rewards or completing the quest.*
 
 ## Gary [N/A]
-
-This quest can be completed for each stage Gary has.
 
 **Location**: Anywhere in the wild.
 
@@ -228,8 +224,6 @@ This is also the only place to retrieve Lapras after the quest update.
 You must have the **FOG BADGE** in order to interact with Lapras.
 
 ## Red (The Final Quest) [N/A]
-
-This quest can be completed for each stage Gary has.
 
 **Location**: Mt. Silver
 
