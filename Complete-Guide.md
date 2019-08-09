@@ -81,3 +81,7 @@ We recommend you to *read* **all** of the guides to make sure you understand Pok
 [Day Care And Breeding](https://github.com/pokebotred/pokebotwiki/wiki/Day-Care-and-Breeding)
 
 [Poké Contests](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Contests)
+
+[Achievements](https://github.com/pokebotred/pokebotwiki/wiki/Achievements)
+
+[Quests](https://github.com/pokebotred/pokebotwiki/wiki/Quests)
