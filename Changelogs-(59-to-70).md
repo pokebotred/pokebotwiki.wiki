@@ -1,3 +1,24 @@
+## Patch 70 (8/10/2019)
+
+### • Quests has been added.
+
+For more information see:
+
+https://github.com/pokebotred/pokebotwiki/wiki/Quests
+
+### • Pokémon Stats for User Pokémons has been migrated and updated to fix stat bugs.
+
+### • Missing baby statuses for pokémons has been fixed.
+
+### • New achievements has been added.
+
+For a full list see:
+
+https://github.com/pokebotred/pokebotwiki/wiki/Achievements
+
+### • Safari Zone has been added.
+
+
 ## Patch 69 (8/8/2019)
 
 ### • The bot now posts a meme every 8 hours.
