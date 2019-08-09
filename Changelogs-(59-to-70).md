@@ -26,6 +26,8 @@ This allows you to shape your own adventure!
 
 There are now always 2 interactions per post instead of 1 as in the past. Certain posts are limited to 1 interaction BUT allows you to choose which part to interact with.
 
+### • !freegift is now Discord only.
+
 ### • Day Care / Breeding has been implemented.
 
 ### • Contest Halls
