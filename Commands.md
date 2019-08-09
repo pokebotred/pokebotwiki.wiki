@@ -37,88 +37,38 @@ Will attempt to catch a pokémon.
 
 !catch2 is for the pokémon shown on the right.
 
-### !battlepoke (!battlepoke1 / !battlepoke2)
+### !battle (!battle1 / !battle2)
 
-Battles a pokémon.
-
-```
-!battlepoke1
-!battlepoke2
-```
-
-Aliases:
+Battles a pokémon, a trainer or gymleader.
 
 ```
-!fightpoke1
-!fightpoke2
-!combatpoke1
-!combatpoke2
-!attackpoke1
-!attackpoke2
-```
-
-!battlepoke1 is for battling the pokémon on the left.
-
-!battlepoke2 is for battling the pokémon on the right.
-
-You can also set your team by using the TEAM_INDEX argument.
-
-```
-!battlepoke1 2
-```
-
-### !battletrainer (!battletrainer1 / !battletrainer2)
-
-Battles a trainer.
-
-```
-!battletrainer1
-!battletrainer2
-!battletrainer1 TEAM_INDEX
-!battletrainer2 TEAM_INDEX
+!battle
+!battle1
+!battle2
 ```
 
 Aliases:
 
 ```
-!fighttrainer1
-!fighttrainer2
-!combattrainer1
-!combattrainer2
-!attacktrainer1
-!attacktrainer2
+!attack
+!attack1
+!attack2
+!fight
+!fight1
+!fight2
+!combat
+!combat1
+!combat2
 ```
 
-!battletrainer1 is for battling the trainer on the left.
+!battle1 is for battling the pokémon, trainer or leader on the left.
 
-!battletrainer2 is for battling the trainer on the right.
+!battle2 is for battling the pokémon, trainer or leader on the right.
 
 You can also set your team by using the TEAM_INDEX argument.
 
 ```
-!battletrainer1 2
-```
-
-### !battleleader
-
-Battles the current gym leader.
-
-```
-!battleleader
-```
-
-Aliases:
-
-```
-!fightleader
-!combatleader
-!attackleader
-```
-
-You can also set your team by using the TEAM_INDEX argument.
-
-```
-!battleleader 2
+!battle1 2
 ```
 
 ### !battleplayer
@@ -139,6 +89,16 @@ Aliases:
 !fightplayer
 !combatplayer
 !attackplayer
+```
+
+### !quest
+
+Completes the current quest if you meet the requirements.
+
+Does not count for quests that are completed with battles.
+
+```
+!quest
 ```
 
 ### !give
@@ -680,12 +640,24 @@ Shows information about the day care and what pokémons you have in it etc.
 
 This can also be used to check whether there is an egg or not.
 
+```
+!daycare
+```
+
 ### !achievements
 
 Shows your achievements.
 
 ```
-!daycare
+!achievements
+```
+
+### !quests
+
+Shows your quests.
+
+```
+!quests
 ```
 
 ### !trainerid
