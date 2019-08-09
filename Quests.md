@@ -54,7 +54,7 @@ If you have the **THUNDER BADGE** then you can retrieve the **BICYCLE** from the
 * 1000p
 * 2 Quest Points
 
-When the end of Safari Zone shows you're able to complete this quest.
+When this quest shows up on Safari Zone you're able to complete it.
 
 ## Ah howhee ho hoo! Eef ee hafahi ho!
 
