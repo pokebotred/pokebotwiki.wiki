@@ -1,3 +1,5 @@
+Quests marked with [N/A] will be coming in part II of the quest update.
+
 Here are a list of all quests you can complete on your adventure, as well how to do them and their prizes.
 
 Note: You can only do each quest once!
@@ -176,7 +178,7 @@ Defeat a **TEAM ROCKET GRUNT** for a 1% chance of retrieving a **POWER PLANT PAR
 
 **This quest cannot be completed until you have all badges.**
 
-## Ash
+## Ash [N/A]
 
 This quest can be completed for each stage Ash has.
 
@@ -193,7 +195,7 @@ Beat Ash to complete this quest. His team's levels will be relative to yours.
 
 *Note: You can still fight him but without receiving any rewards or completing the quest.*
 
-## Gary
+## Gary [N/A]
 
 This quest can be completed for each stage Gary has.
 
@@ -225,7 +227,7 @@ This is also the only place to retrieve Lapras after the quest update.
 
 You must have the **FOG BADGE** in order to interact with Lapras.
 
-## Red (The Final Quest)
+## Red (The Final Quest) [N/A]
 
 This quest can be completed for each stage Gary has.
 
