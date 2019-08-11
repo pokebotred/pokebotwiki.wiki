@@ -201,7 +201,7 @@ Beat Ash to complete this quest. His team's levels will be relative to yours.
 * 500 - 1250p
 * 3 Quest Points
 
-Beat Ash to complete this quest. His team's levels will be relative to yours.
+Beat Gary to complete this quest. His team's levels will be relative to yours.
 
 **This quest cannot be completed until you have 8 badges in a certain region.**
 
