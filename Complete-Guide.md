@@ -32,6 +32,8 @@ We recommend you to *read* **all** of the guides to make sure you understand Pok
 
 [Player Avatars](https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars)
 
+[Player Houses](https://github.com/pokebotred/pokebotwiki/wiki/Player-Houses)
+
 ## Pokémons
 
 [Pokémon Battles](https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9mon-Battles)
