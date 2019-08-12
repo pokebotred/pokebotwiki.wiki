@@ -12,6 +12,8 @@ In Love = 1000
 
 ### • Fixed some bugs
 
+*Note: If you have lost an extra egg please send us a message so we can return the egg to you since the bug should be fixed now.*
+
 ## Patch 72 (8/11/2019)
 
 ### • Player Houses has been added.
