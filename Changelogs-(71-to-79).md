@@ -10,6 +10,7 @@ In Love = 1000
 
 ### • Eevee is no longer required to be "In Love" to evolve into Umbreon or Espeon.
 
+### • Eevee only has to be "Happy" to evolve into Umbreon or Espeon.
 
 ### • Two new trading channels for the bot so the primary channels aren't spammed with trades.
 
