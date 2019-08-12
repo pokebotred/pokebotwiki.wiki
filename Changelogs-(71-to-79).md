@@ -1,3 +1,17 @@
+## Patch 73 (8/12/2019)
+
+### • Friendship's difficulty has been raised.
+
+Happy = 250
+Very Happy = 500
+In Love = 1000
+
+### • Two new trading channels for the bot so the primary channels aren't spammed with trades.
+
+### • Damage rate for happy / love etc. has been changed to make them more rare.
+
+### • Fixed some bugs
+
 ## Patch 72 (8/11/2019)
 
 ### • Player Houses has been added.
