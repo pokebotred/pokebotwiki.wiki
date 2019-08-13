@@ -136,6 +136,14 @@ These avatars are only available to people who're supporting us on Patreon.
 
 https://patreon.com/pokebotred
 
+### Marnie
+
+![Marnie](https://github.com/pokebotred/pokebotwiki/blob/master/media/Marnie.png?raw=true)
+
+### Selene2
+
+![Selene 2](https://github.com/pokebotred/pokebotwiki/blob/master/media/Selene%202.png?raw=true)
+
 ### Bianca
 
 ![Bianca](https://github.com/pokebotred/pokebotwiki/blob/master/media/Bianca.png?raw=true)
