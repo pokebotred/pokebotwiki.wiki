@@ -82,7 +82,7 @@ https://github.com/pokebotred/pokebotwiki/wiki/Player-Avatars
 |---|---|---|---|
 | Skyla | ![Skyla](https://github.com/pokebotred/pokebotwiki/blob/master/media/Skyla.png?raw=true) | Flying types cannot have weakened attacks. | 250 PKP |
 | Marley | ![Marley](https://github.com/pokebotred/pokebotwiki/blob/master/media/Marley.png?raw=true) | Pokémons will automatically evolve first time at level 30 and second time at level 50 skipping evolution chances. | 300 PKP |
-| Breeder | ![Breeder](https://github.com/pokebotred/pokebotwiki/blob/master/media/Marley.png?raw=true) | Breeding success is double as high with a wait time of 4 hours only as well. | 300 PKP |
+| Breeder | ![Breeder](https://github.com/pokebotred/pokebotwiki/blob/master/media/Breeder.png?raw=true) | Breeding success is double as high with a wait time of 4 hours only as well. | 300 PKP |
 | Prof. Oak | ![Prof. Oak](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Oak.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Prof. Elm| ![Prof. Elm](https://github.com/pokebotred/pokebotwiki/blob/master/media/Prof.%20Elm.png?raw=true) | 10% higher catch rate | 100 PKP |
 | Ash | ![Ash](https://github.com/pokebotred/pokebotwiki/blob/master/media/Ash.png?raw=true) | Higher evolution chance | 120 PKP |
