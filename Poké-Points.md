@@ -112,7 +112,7 @@ You can see all your skins with the !myskins command.
 
 | Skin | Image | Ability | Price (PKP) |
 |---|---|---|---|
-| Galar Zigzagoon | ![Galar Zigzagoon](https://github.com/pokebotred/pokebotwiki/blob/master/media/Galar%20Zigzagoon.png?raw=true) | Wild Pokémons cannot flee battle if a **Galar Zigzagoon** has been in battle. | 300 PKP |
+| Galar Zigzagoon | ![Galar Zigzagoon](https://github.com/pokebotred/pokebotwiki/blob/master/media/Galar%20Zigzagoon.png?raw=true) | Wild Pokémons cannot flee battle if a **Galar Zigzagoon** is in battle. | 300 PKP |
 | Sir Weezing | ![Sir Weezing](https://github.com/pokebotred/pokebotwiki/blob/master/media/Sir%20Weezing.png?raw=true) | 2-3 times higher rewards for defeating trainers, as well any non-special mechanism attacks will deal 100% poison. | 500 PKP |
 | Mega Rayquaza | ![Mega Rayquaza](https://github.com/pokebotred/pokebotwiki/blob/master/media/Mega%20Rayquaza.png?raw=true) | Has a 1/10 chance to one-hit ko. All attacks have a 50% chance of being super effective, bypassing type checks when succeeding. | 1000 PKP |
 | Badass Pikachu | ![Badass Pikachu](https://github.com/pokebotred/pokebotwiki/blob/master/media/badass_pikachu.png?raw=true) | Always deals 1.5 x damage - Mood damage is ignored. **(THIS SKIN CANNOT BE USED WITH SURFING-PIKACHU)** | 200 PKP |
