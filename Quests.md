@@ -8,6 +8,18 @@ You complete a quest using the **!quest** command when the quest photo shows up.
 
 To see your quests use the `!quests` command.
 
+## Legendary Chuck
+
+**Location**: Cianwood City (Event)
+
+**Rewards**:
+
+* Champions Belt
+* 99 Storm Badges
+* 5 Quest Point
+
+Defeat Legendary Chuck to complete the quest.
+
 ## Captain Seasick
 
 **Location**: S.S. Anne (Vermilion City)
