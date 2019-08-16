@@ -4,7 +4,7 @@ Pokébot has a high maintenance cost, server cost and takes up a lot of space an
 
 That's why by helping us through Patreon you'll also be rewarded every month with some excellent gifts.
 
-There are 3 tiers on Patreon each with their own and some shared benefits.
+There are 4 tiers on Patreon each with their own and some shared benefits.
 
 If you wanna know more head over to our [Patreon](https://www.patreon.com/pokebotred)!
 
@@ -19,7 +19,7 @@ We currently have 14 Patrons helping us out.
 * Double Exp
 * Private Discord Channels (Including private bot channels such as trading, housing and the regular bot.)
 * Unique set of avatars
-* Secret Monthly Gift
+* Secret Monthly Gift (Different every month)
 
 ## Trainer Tier ($5)
 
@@ -40,3 +40,12 @@ We currently have 14 Patrons helping us out.
 * 20 Special Poké Balls
 * Boosted chance for evolving pokémons
 * 300 Poké Points
+
+## Pokébot Champion Tier ($22)
+
+* 40 Special Potions
+* 40 Special Poké Balls
+* Boosted chance for evolving pokémons
+* 500 Poké Points
+* Free monthly housing items (Different every month)
+* Free monthly unique avatar(s) (Different every month) (Not the same as the regular Patreon avatars.)
