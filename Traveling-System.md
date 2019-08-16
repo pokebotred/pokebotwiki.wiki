@@ -23,9 +23,11 @@ The type of the pokémon as well trainer all depends on the area and it tries to
 A town post can contain the following
 
 * A Poké Center (100%)
-* Gym (If the town has a gym) (50% | 25% if the town has a contest hall as well)
-* Contest (If the town has a contest hall) (50% | 25% if the town has a gym as well)
-* Poké Mart (Sells either pokéballs / potions OR stones) (100% | 50% if the town has a gym or contest hall)
+* Gym (If the town has a gym) (100% | 50% if the town has a contest hall as well)
+* Contest (If the town has a contest hall) (33% | 50% if the town has a gym as well)
+* Poké Mart (Sells either pokéballs / potions OR stones) (72%)
+* Day Care (13%)
+* Quest (If there are any quests) (15%)
 
 ## City
 
@@ -34,7 +36,9 @@ A city post can contain the following
 * A Poké Center (100%)
 * Gym (If the city has a gym) (50% | 25% if the city has a contest hall as well)
 * Contest (If the city has a contest hall) (50% | 25% if the city has a gym as well)
-* Poké Mall (Sells either boost items or TMs) (100% | 50% if the city has a gym or contest hall)
+* Poké Mall (Sells either boost items or TMs) (72%)
+* Day Care (13%)
+* Quest (If there are any quests) (15%)
 
 ---
 
