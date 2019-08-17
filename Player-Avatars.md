@@ -130,6 +130,18 @@ https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points#player-avatars
 
 ![May](https://github.com/pokebotred/pokebotwiki/blob/master/media/May.png?raw=true)
 
+## Special Avatars
+
+These avatars are only given on special occasions.
+
+There are no specifications given on how you obtain them but previous giveaways are always stated.
+
+### Nessa
+
+* Obtained when being Pokébot Champion on Patreon.
+
+![Nessa](https://github.com/pokebotred/pokebotwiki/blob/master/media/Nessa.png?raw=true)
+
 ## Patreon Only Avatars
 
 These avatars are only available to people who're supporting us on Patreon.
