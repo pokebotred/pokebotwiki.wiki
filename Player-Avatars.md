@@ -146,6 +146,7 @@ There are no specifications given on how you obtain them but previous giveaways 
 
 * Extra battle rounds (+20)
 * Higher catch-rate for pokémons
+* Wild Pokémons cannot flee.
 
 ## Patreon Only Avatars
 
