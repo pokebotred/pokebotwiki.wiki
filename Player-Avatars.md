@@ -142,6 +142,11 @@ There are no specifications given on how you obtain them but previous giveaways 
 
 ![Nessa](https://github.com/pokebotred/pokebotwiki/blob/master/media/Nessa.png?raw=true)
 
+#### Abilities
+
+* Extra battle rounds (+20)
+* Higher catch-rate for pokémons
+
 ## Patreon Only Avatars
 
 These avatars are only available to people who're supporting us on Patreon.
