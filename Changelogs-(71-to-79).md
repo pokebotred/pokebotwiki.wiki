@@ -1,5 +1,9 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • TM108 has been removed since it's Rock Smash which is HM09
+
+If you have TM108 it cannot be used to teach a pokémon Rock Smash anymore. It can still be sold however.
+
 ### • Double EXP-Dex and Triple EXP-Dex can now be bought again.
 
 ### • Master Ball (That Doesn't Work) now has two new aliases to make it tradable.
