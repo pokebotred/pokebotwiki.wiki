@@ -1,3 +1,23 @@
+## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
+
+### • !fill command for filling an area in your house with map objects.
+
+### • !unfill command for removing map objects within area in your house.
+
+### • Fixed a graphical rendering bug for houses.
+
+### • New really short item aliases for items that can be used with ex. !catch etc.
+
+| Item  | New Alias  |
+|---|---|
+| Poké Ball  | p |
+| Great Ball  | g |
+| Ultra Ball  | u |
+| Special Ball  | s |
+| Master Ball  | m |
+
+### • Fixed a lot of bugs (unknown listing)
+
 ## Patch 73 (8/12/2019)
 
 ### • Friendship's difficulty has been raised.
