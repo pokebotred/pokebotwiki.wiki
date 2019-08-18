@@ -1,5 +1,13 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • Fixed quests requiring badges not functioning properly.
+
+### • Quests now show up always for cities / towns they are in *unless* they're a battle quest then they have a 25% rate.
+
+### • Breeding has been fixed with Ditto
+
+### • Breeding has been fixed with not repeating the same pokémon for all future eggs if one of the pokémons stay in Day Care.
+
 ### • !fill command for filling an area in your house with map objects.
 
 ### • !unfill command for removing map objects within area in your house.
