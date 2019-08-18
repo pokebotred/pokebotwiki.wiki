@@ -1,5 +1,15 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • Addded !wreck as a new alias for !battle.
+
+### • Fixed Azurill not having its baby status set.
+
+It was missing its evolution state.
+
+### • Fixed **Destiny Bond** not killing the attacker if the damage was less than their current HP.
+
+Now both HP's are just set to 0.
+
 ### • Fixed quests requiring badges not functioning properly.
 
 ### • Quests now show up always for cities / towns they are in *unless* they're a battle quest then they have a 25% rate.
