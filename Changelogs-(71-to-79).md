@@ -1,5 +1,9 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • Fixed type table for **fairy** types.
+
+### • Calm Mind's accuracy is now 100% as it's supposed to be.
+
 ### • Rest will now cause the pokémon to sleep for 2 rounds only.
 
 ### • Fixed Fututre Sight not to override the current turn's move.
