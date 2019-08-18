@@ -1,4 +1,4 @@
-## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
+## Patch 74 (8/18/2019)
 
 ### • New achievement called "Togepi Love"
 
