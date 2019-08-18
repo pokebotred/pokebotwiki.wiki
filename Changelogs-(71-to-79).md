@@ -1,5 +1,10 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • Master Ball (That Doesn't Work) now has two new aliases to make it tradable.
+
+* **masterballthatdoesn'twork**
+* **masterball(thatdoesn'twork)**
+
 ### • Fixed Bide.
 
 ### • Fixed type table for **fairy** types.
