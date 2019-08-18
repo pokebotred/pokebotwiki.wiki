@@ -1,6 +1,6 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
-### • Addded !wreck as a new alias for !battle.
+### • Added !wreck as a new alias for !battle.
 
 ### • Fixed Azurill not having its baby status set.
 
