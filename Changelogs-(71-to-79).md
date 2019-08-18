@@ -1,5 +1,11 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • New achievement called "Togepi Love"
+
+This achievement is awarded when you hatch a Togepi and you unlock the Kris avatar.
+
+Anyone currently having the Kris avatar will also be awarded the achievement.
+
 ### • TM108 has been removed since it's Rock Smash which is HM09
 
 If you have TM108 it cannot be used to teach a pokémon Rock Smash anymore. It can still be sold however.
