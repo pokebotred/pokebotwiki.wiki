@@ -1,5 +1,7 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • Fixed Bide.
+
 ### • Fixed type table for **fairy** types.
 
 ### • Calm Mind's accuracy is now 100% as it's supposed to be.
