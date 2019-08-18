@@ -1,5 +1,7 @@
 ## Patch 74 (8/18/2019) (This patch is not yet released or released partially. Still being updated.)
 
+### • Double EXP-Dex and Triple EXP-Dex can now be bought again.
+
 ### • Master Ball (That Doesn't Work) now has two new aliases to make it tradable.
 
 * **masterballthatdoesn'twork**
