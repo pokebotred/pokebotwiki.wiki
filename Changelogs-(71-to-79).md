@@ -1,4 +1,4 @@
-## Patch 74 (Not Released)
+## Patch 75 (Not Released)
 
 ### • Fixed EXP not being added for pokémons fainted before battle
 
