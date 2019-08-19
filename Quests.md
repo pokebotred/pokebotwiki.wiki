@@ -232,7 +232,7 @@ This quest can only be completed on a Friday when a Lapras shows in Union Cave a
 
 This is also the only place to retrieve Lapras after the quest update.
 
-You must have the **FOG BADGE** in order to interact with Lapras.
+You must have the **FOG BADGE** in order to catch the Lapras.
 
 ## Red (The Final Quest) [N/A]
 
