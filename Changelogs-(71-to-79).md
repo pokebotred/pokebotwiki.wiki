@@ -1,3 +1,11 @@
+## Patch 74 (Not Released)
+
+### • Fixed EXP not being added for pokémons fainted before battle
+
+### • Rank posts only lasts 5 minutes instead of 10.
+
+### • Fixed the Master Ball (That Doesn't Work) alias.
+
 ## Patch 74 (8/18/2019)
 
 ### • New achievement called "Togepi Love"
