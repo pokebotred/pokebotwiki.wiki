@@ -60,7 +60,7 @@ https://patreon.com/pokebotred
 1. Contact **bauss** (owner) on Discord *OR* contact us on messenger on our Facebook page.
 2. State your Transaction ID and Trainer ID
 3. Wait for a response
-4. You will receive your purchase shortly
+4. You will receive your purchase shortly after
 
 ---
 
