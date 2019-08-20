@@ -69,7 +69,7 @@ https://patreon.com/pokebotred
 To buy something from the Poké Points store simply use the `!pokestore` command on Discord.
 
 ```
-!pokestore Prof-Oak
+!pokestore Prof. Oak
 ```
 
 ## Player Avatars
