@@ -39,6 +39,7 @@ Here are a list of all achievements and how get them.
 | WHO GON' STOP ME? | Have your first pokémon solo a whole team of at least 3 pokémons without losing health. |
 | UNTOUCHABLE | Have your first pokémon solo a whole team of at least 6 pokémons without losing health. |
 | GODLIKE | Have your first pokémon solo the **ELITE FOUR**. Losing health is fine. |
+| AMAZING! | Given out August 20th 2019 to active users for the ongoing event and as a result of winning the current round in the BAS Bot Contest |
 
 
 
