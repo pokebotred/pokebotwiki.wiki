@@ -189,7 +189,7 @@ Defeat a **TEAM ROCKET GRUNT** for a 1% chance of retrieving a **POWER PLANT PAR
 
 **This quest cannot be completed until you have all badges.**
 
-## Ash [N/A]
+## Ash
 
 **Location**: Anywhere in the wild.
 
@@ -204,7 +204,7 @@ Beat Ash to complete this quest. His team's levels will be relative to yours.
 
 *Note: You can still fight him but without receiving any rewards or completing the quest.*
 
-## Gary [N/A]
+## Gary
 
 **Location**: Anywhere in the wild.
 
