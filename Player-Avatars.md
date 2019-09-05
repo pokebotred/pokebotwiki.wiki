@@ -148,6 +148,17 @@ There are no specifications given on how you obtain them but previous giveaways 
 * Higher catch-rate for pokémons
 * Wild Pokémons cannot flee.
 
+### Nurse Joy
+
+* Obtained when being Pokébot Champion on Patreon.
+
+![Nessa](https://github.com/pokebotred/pokebotwiki/blob/master/media/Nurse%20Joy.png?raw=true)
+
+#### Abilities
+
+* Pokémons will always heal before and after a battle.
+* Wild Pokémons cannot flee.
+
 ## Patreon Only Avatars
 
 These avatars are only available to people who're supporting us on Patreon.
