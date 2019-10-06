@@ -152,12 +152,22 @@ There are no specifications given on how you obtain them but previous giveaways 
 
 * Obtained when being Pokébot Champion on Patreon.
 
-![Nessa](https://github.com/pokebotred/pokebotwiki/blob/master/media/Nurse%20Joy.png?raw=true)
+![Nurse Joy](https://github.com/pokebotred/pokebotwiki/blob/master/media/Nurse%20Joy.png?raw=true)
 
 #### Abilities
 
 * Pokémons will always heal before and after a battle.
 * Wild Pokémons cannot flee.
+
+### Mom
+
+* Obtained when being Pokébot Champion on Patreon.
+
+![Mom](https://github.com/pokebotred/pokebotwiki/blob/master/media/Mom.png?raw=true)
+
+#### Abilities
+
+* Always earning 3x money from battles.
 
 ## Patreon Only Avatars
 
