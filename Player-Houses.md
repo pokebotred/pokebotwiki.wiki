@@ -1,5 +1,9 @@
 A player house allows you to decorate a custom house.
 
+Read more about Poké Points (Used to purchase houses, decoration etc.)
+
+https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points
+
 There are different houses and sizes.
 
 Sizes: (When specifying sizes for commands replace _ with x) Ex. instead of **8_8** then it's **8x8**.
