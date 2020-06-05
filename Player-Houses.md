@@ -6,6 +6,12 @@ https://github.com/pokebotred/pokebotwiki/wiki/Pok%C3%A9-Points
 
 There are different houses and sizes.
 
+Example House:
+
+![housepokemon](https://raw.githubusercontent.com/pokebotred/pokebotwiki/master/media/housepokemon.png)
+
+_The displayed house is Lela's (2174415409332709) house._
+
 Sizes: (When specifying sizes for commands replace _ with x) Ex. instead of **8_8** then it's **8x8**.
 
 ![HOUSE_SIZES](https://raw.githubusercontent.com/pokebotred/pokebotwiki/master/media/HOUSE_SIZES.png)
